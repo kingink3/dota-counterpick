@@ -11,6 +11,7 @@
 
 import {
   barRects,
+  BAR_THRESHOLDS,
   countPlayerBars,
   FEATURE_LEN,
   classifySlot,
@@ -71,6 +72,8 @@ export interface ScreenHandlers {
   onStatus(s: ScreenStatus): void;
   /** raw per-frame reads (for the debug readout). */
   onFrame?(f: Frame): void;
+  /** a partial draft frame was kept (see `savePartial`). */
+  onPartial?(): void;
   /** the selected unit's inventory changed (bottom HUD, ADR-025). */
   onInventory?(r: HudRead): void;
   /** the in-game clock was read (top bar, ADR-026). */
@@ -370,6 +373,10 @@ export class ScreenReader {
   private locateCtx?: CanvasRenderingContext2D;
   private clockCtx?: CanvasRenderingContext2D;
   private clock = new GameClock();
+  /** the latest draft-screen frame read with fewer than 10 heroes (full resolution, at most
+   *  every 3 s) - saved on request so a failed read can be checked later (ADR-070). */
+  private partial?: HTMLCanvasElement;
+  private partialAt = 0;
 
   constructor(
     private readonly templates: () => Promise<Template[]>,
@@ -452,6 +459,23 @@ export class ScreenReader {
     this.timer = window.setInterval(() => this.tick(tpl), TICK_MS);
   }
 
+  /** whether a partial draft frame is kept. */
+  get hasPartial(): boolean {
+    return this.partial !== undefined;
+  }
+
+  /** download the kept partial draft frame as a PNG (nothing leaves the browser otherwise). */
+  savePartial(): void {
+    this.partial?.toBlob((b) => {
+      if (!b) return;
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(b);
+      a.download = `draft-frame-${new Date().toISOString().slice(0, 19).replace(/[:T]/g, "-")}.png`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
+    }, "image/png");
+  }
+
   private tick(tpl: Template[]): void {
     const v = this.video;
     if (!v || v.videoWidth === 0) return;
@@ -466,6 +490,14 @@ export class ScreenReader {
     this.last = f;
     this.h.onFrame?.(f);
     const seen = [...f.left, ...f.right].filter((r) => r.kind === "hero").length;
+    if (seen < 10 && f.bars !== undefined && f.bars >= BAR_THRESHOLDS.minBars && t0 - this.partialAt > 3000) {
+      this.partialAt = t0;
+      const c = (this.partial ??= document.createElement("canvas"));
+      c.width = v.videoWidth;
+      c.height = v.videoHeight;
+      c.getContext("2d")?.drawImage(v, 0, 0);
+      this.h.onPartial?.();
+    }
     this.h.onStatus({ kind: "live", seen, width: v.videoWidth, height: v.videoHeight, ms: this.avgMs });
     const c = this.tracker.push(f);
     if (c) this.h.onChange(c);
