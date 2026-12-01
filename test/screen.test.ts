@@ -6,7 +6,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { ScreenTracker, slotRects, type Frame, type SlotRead } from "../src/screen-match.js";
+import { classifySlot, GRID_H, GRID_W, ScreenTracker, slotRects, toFeature, TOP_ROWS, type Frame, type SlotRead } from "../src/screen-match.js";
 
 const E: SlotRead = { kind: "empty" };
 const U: SlotRead = { kind: "unknown", score: 0.4 };
@@ -179,4 +179,24 @@ test("web/index.html: the stylesheet's braces balance and no @media is nested by
     if (mediaOpen && depth === 0) mediaOpen = false;
   }
   assert.equal(depth, 0, "unclosed { in the stylesheet");
+});
+
+test("ranked medal plate over the lower portrait: the top rows still name the hero (ADR-071)", () => {
+  let seed = 7;
+  const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648) * 255;
+  const img = () => Uint8ClampedArray.from({ length: GRID_W * GRID_H * 4 }, (_, i) => (i % 4 === 3 ? 255 : rnd()));
+  const looks = Array.from({ length: 30 }, img);
+  const templates = looks.map((px, k) => {
+    const f = toFeature(px);
+    return { valve: `hero${k}`, left: f.vec, right: f.vec, leftLum: f.lum, rightLum: f.lum };
+  });
+  // hero7 with a flat bright plate over rows 9..16 (the rank badge)
+  const slot = Uint8ClampedArray.from(looks[7]!);
+  for (let y = TOP_ROWS; y < GRID_H; y++) for (let x = 0; x < GRID_W; x++) slot.set([230, 200, 120, 255], (y * GRID_W + x) * 4);
+  const read = classifySlot(toFeature(slot), "left", templates as never);
+  assert.equal(read.kind, "hero");
+  assert.equal(read.kind === "hero" && read.valve, "hero7");
+  // a slot that is nothing like any portrait stays unknown
+  const none = classifySlot(toFeature(img()), "left", templates as never);
+  assert.notEqual(none.kind, "hero");
 });

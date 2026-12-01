@@ -284,7 +284,39 @@ export const THRESHOLDS = {
    *  empty slots <= 0.55 / margin <= 0.11). */
   previewAccept: 0.55,
   previewMargin: 0.25,
+  /** top rows only (ranked medal plate): NCC to accept. Measured in the browser on two ranked
+   *  drafts at 1440p: 18 visible heroes 0.76-0.94 (margins 0.13-0.45); a slot without a portrait
+   *  and an unknown cosmetic <= 0.62 (margins <= 0.04). */
+  topAccept: 0.75,
+  /** ...with a smaller margin when the whole-crop match names the same hero (Legion
+   *  Commander: top 0.90 / margin 0.13, whole crop also Legion). */
+  topAgreeMargin: 0.08,
 } as const;
+
+/** Rows of the 24x17 grid above the ranked medal plate ("Knight II", "Calibrating" and the
+ *  stars cover the lower part of every portrait in ranked matchmaking): at 1440p the crop
+ *  starts at y 10 and the plate at about y 55 -> rows 0..8 (ADR-071). */
+export const TOP_ROWS = 9;
+const TOP_LEN = GRID_W * TOP_ROWS * 3;
+const topCache = new WeakMap<Float32Array, Float32Array>();
+/** the first TOP_ROWS rows of a feature vector, normalised again (NCC on that part only). */
+export function topOf(vec: Float32Array): Float32Array {
+  let out = topCache.get(vec);
+  if (out) return out;
+  out = new Float32Array(TOP_LEN);
+  let mean = 0;
+  for (let i = 0; i < TOP_LEN; i++) mean += vec[i]!;
+  mean /= TOP_LEN;
+  let norm = 0;
+  for (let i = 0; i < TOP_LEN; i++) {
+    out[i] = vec[i]! - mean;
+    norm += out[i]! * out[i]!;
+  }
+  norm = Math.sqrt(norm) || 1;
+  for (let i = 0; i < TOP_LEN; i++) out[i] = out[i]! / norm;
+  topCache.set(vec, out);
+  return out;
+}
 
 export function classifySlot(
   feat: Feature,
@@ -302,6 +334,13 @@ export function classifySlot(
   }
   if (best >= THRESHOLDS.accept && best - second >= THRESHOLDS.margin) {
     return { kind: "hero", valve: bestValve, score: best, margin: best - second };
+  }
+  // ranked: the medal plate hides the lower part - compare the part above it (ADR-071)
+  const ft = topOf(feat.vec);
+  const top = rank(templates, (t) => dot(ft, topOf(side === "left" ? t.left : t.right)));
+  const tm = top.best - top.second;
+  if (top.best >= THRESHOLDS.topAccept && (tm >= THRESHOLDS.margin || (tm >= THRESHOLDS.topAgreeMargin && top.valve === bestValve))) {
+    return { kind: "hero", valve: top.valve, score: top.best, margin: tm };
   }
   return { kind: "unknown", ...(bestValve ? { best: bestValve } : {}), score: best };
 }
