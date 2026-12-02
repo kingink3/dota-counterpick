@@ -5,7 +5,7 @@
 // =============================================================================
 
 import { idleRuns, idleSeconds, idleTime, type IdleReport } from "./review-idle.js";
-import { disabledAt, type ReplayTimeline } from "./replay.js";
+import { DEATH_WINDOW, disabledAt, FREE_MIN, freeSeconds, type ReplayTimeline } from "./replay.js";
 import { buildPlan, mmss, teamWindow, WINDOW_PP, type ItemPlan, type ItemStats, type ItemTiming } from "./item-plan.js";
 import type { KnowledgeBase } from "./knowledge.js";
 import { archetypeOf, resolve } from "./resolver.js";
@@ -325,15 +325,18 @@ const CONFIDENCE: Record<string, [Confidence, MissingContext[]?]> = {
   high_imp: ["possible", ["role_context"]],
 };
 /** findings judged against ranked averages: only possible when the mode does not match. */
+/** with the replay (ADR-072) disables on you are known: no "stuns on you are not in the data". */
+const DEATH_IDS = new Set(["died_with_item_ready", "ult_unused", "heal_unused", "silent_death"]);
 const BENCH_IDS = new Set(["low_cs10", "good_cs10", "low_nw20", "behind_late", "slow_core", "fast_core", "many_deaths", "farm_stall"]);
 /** problems are ranked by severity x this weight: a cheap sure thing can beat a costly guess. */
 const CONF_WEIGHT: Record<Confidence, number> = { confirmed: 1, likely: 0.85, possible: 0.55 };
 
-function assess(f: Finding, comparable: boolean): void {
+function assess(f: Finding, comparable: boolean, replay = false): void {
   if (!f.confidence) {
     const [c, m] = CONFIDENCE[f.id] ?? CONFIDENCE[f.id.split(":")[0]!] ?? ["likely", ["causality"]];
     f.confidence = c;
-    if (m?.length) f.missingContext = [...m];
+    const known = replay && DEATH_IDS.has(f.id) ? m?.filter((x) => x !== "self_disabled") : m;
+    if (known?.length) f.missingContext = [...known];
   }
   if (!comparable && BENCH_IDS.has(f.id)) {
     f.confidence = "possible";
@@ -729,15 +732,24 @@ export function reviewMatch(d: MatchData, account: number, ctx: ReviewContext): 
     }
     return best && t - best.time < 15 ? best : undefined;
   };
+  // ADR-072: from the replay - stunned / hexed / silenced (spells) or muted (items) through
+  // the last seconds = no chance to press it, so it is not "had it and did not use it"
+  const offSpell = d.replay ? disabledAt(d.replay, mine.playerSlot, "ability") : undefined;
+  const offItem = d.replay ? disabledAt(d.replay, mine.playerSlot, "item") : undefined;
+  const noChance = (off: ((t: number) => boolean) | undefined, t: number) => !!off && freeSeconds(off, t - DEATH_WINDOW, t) < FREE_MIN;
   const deaths: DeathRow[] = deathsList.map((dd) => {
-    const unused = invAt(dd.time).filter((k) => {
+    const itemsStopped = noChance(offItem, dd.time);
+    const spellsStopped = noChance(offSpell, dd.time);
+    const unused = itemsStopped ? [] : invAt(dd.time).filter((k) => {
       if (!SAVE_ITEMS.has(k)) return false;
       const cd = ids.cd[k] ?? 30;
       const last = used.filter((u) => u.k === k && u.t <= dd.time).map((u) => u.t).pop();
       return last === undefined || dd.time - last > cd; // ready and not pressed
     });
     const flags: string[] = [];
-    if (dd.hasHealAvailable) flags.push("heal available");
+    if (itemsStopped && spellsStopped) flags.push("disabled until death");
+    else if (spellsStopped) flags.push("silenced until death");
+    if (dd.hasHealAvailable && !itemsStopped) flags.push("heal available");
     if (dd.isWardWalkThrough) flags.push("walked into enemy vision");
     if (dd.isAttemptTpOut) flags.push("tried to TP out");
     if (dd.isBurst) flags.push("burst");
@@ -746,7 +758,7 @@ export function reviewMatch(d: MatchData, account: number, ctx: ReviewContext): 
     const unseen = dd.vision && dd.vision.sawKillersFor !== null && dd.vision.sawKillersFor <= FOG_SEEN_MAX;
     if (unseen) flags.push(dd.vision!.enemySawFor >= SEEN_FIRST ? `killers unseen, they saw you ${dd.vision!.enemySawFor} s before` : "killers unseen before the hit");
     if (dd.vision && dd.vision.missing >= 3) flags.push(`${dd.vision.missing} enemies missing`);
-    const ultReady = ultIds.size > 0 && dd.isEngagedOnDeath && !ultCasts.some((t) => t <= dd.time && dd.time - t < 90);
+    const ultReady = ultIds.size > 0 && dd.isEngagedOnDeath && !spellsStopped && !ultCasts.some((t) => t <= dd.time && dd.time - t < 90);
     if (ultReady) flags.push("ultimate not used");
     let alone: boolean | undefined;
     if (d.positions && dd.positionX != null && dd.positionY != null) {
@@ -990,7 +1002,7 @@ export function reviewMatch(d: MatchData, account: number, ctx: ReviewContext): 
   }
 
   // ---- battles: idle spells / items, mana, targets, positioning ---------------
-  const battles = analyseBattles(s, me, d.positions, ids, name, ultIds, d.health, d.replay ? disabledAt(d.replay, mine.playerSlot) : undefined);
+  const battles = analyseBattles(s, me, d.positions, ids, name, ultIds, d.health, offSpell && offItem ? (t, use) => (use === "item" ? offItem(t) : offSpell(t)) : undefined);
   if (battles?.battles.length) findings.push(...battleFindings(battles, position, !!d.replay));
 
   // ---- priorities: a problem is what cost the game, not what differs from the plan ----
@@ -1076,7 +1088,7 @@ export function reviewMatch(d: MatchData, account: number, ctx: ReviewContext): 
     });
   }
 
-  for (const f of findings) assess(f, benchSure);
+  for (const f of findings) assess(f, benchSure, !!d.replay);
   const weight = (f: Finding) => f.severity * CONF_WEIGHT[f.confidence ?? "likely"];
   const problems = findings.filter((f) => !f.good && !f.note).sort((a, b) => weight(b) - weight(a));
   // a guess is never the first thing to fix: it waits in Work on with "check the replay"

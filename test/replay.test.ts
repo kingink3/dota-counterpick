@@ -1,7 +1,7 @@
 // ADR-045: the replay timeline (odota/parser NDJSON -> per-second arrays + disables).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { buildTimeline, disabledAt, heroKey } from "../src/replay.js";
+import { buildTimeline, disabledAt, freeSeconds, heroKey, stops } from "../src/replay.js";
 import { idleSeconds } from "../src/review-idle.js";
 
 const iv = (time: number, slot: number, o: Record<string, unknown> = {}) =>
@@ -87,4 +87,22 @@ test("replay: objectives record the heroes that hit them in the last seconds; ma
   assert.deepEqual(m.roshan, { team: 1, mine: 1, enemy: 0 });
   assert.equal(m.towerShare, 1, "the only Radiant hero in the data");
   assert.deepEqual(macroOf(tl, 128)!.roshan, { team: 0, mine: 0, enemy: 1 });
+});
+
+test("what a disable stops (ADR-072): silence - spells, mute - items, root - nothing, stun - both", () => {
+  assert.equal(stops("modifier_silence", "ability"), true);
+  assert.equal(stops("modifier_silence", "item"), false);
+  assert.equal(stops("modifier_item_nullifier_mute", "item"), true);
+  assert.equal(stops("modifier_item_nullifier_mute", "ability"), false);
+  assert.equal(stops("modifier_rooted", "ability"), false);
+  assert.equal(stops("modifier_naga_siren_ensnare", "item"), false);
+  assert.equal(stops("modifier_stunned", "item"), true);
+  assert.equal(stops("modifier_sheepstick_debuff", "ability"), true);
+  assert.equal(stops("modifier_doom_bringer_doom", "item"), true);
+  const tl = { v: 1, start: 0, heroes: {}, disables: [{ t: 95, d: 5, slot: 0, kind: "modifier_stunned" }, { t: 90, d: 10, slot: 1, kind: "modifier_silence" }] } as never;
+  // stunned the whole last 5 s before dying at 100: no free time for spells or items
+  assert.equal(freeSeconds(disabledAt(tl, 0, "item"), 95, 100), 0);
+  // silenced: spells stopped, items free
+  assert.equal(freeSeconds(disabledAt(tl, 1, "ability"), 95, 100), 0);
+  assert.equal(freeSeconds(disabledAt(tl, 1, "item"), 95, 100), 5);
 });

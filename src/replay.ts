@@ -172,7 +172,30 @@ export function buildTimeline(lines: Iterable<string>): ReplayTimeline | undefin
 }
 
 /** is the hero in `slot` under a disable at game time t? */
-export function disabledAt(tl: ReplayTimeline, slot: number): (t: number) => boolean {
-  const mine = tl.disables.filter((d) => d.slot === slot);
+/** What a disable stops (ADR-072). Roots, leashes and disarms stop neither spells nor items;
+ *  a silence stops spells, not items; a mute stops items; Doom, stuns, hexes, cyclones,
+ *  sleeps, fears, taunts, Duel, Black Hole, Chronosphere... stop both. */
+export type UseOf = "ability" | "item";
+export function stops(kind: string, use: UseOf): boolean {
+  if (/doom/.test(kind)) return true;
+  if (/root|ensnare|disarm|dream_coil/.test(kind)) return false;
+  if (/silence/.test(kind)) return use === "ability";
+  if (/mute/.test(kind)) return use === "item";
+  return true;
+}
+
+export function disabledAt(tl: ReplayTimeline, slot: number, use: UseOf = "ability"): (t: number) => boolean {
+  const mine = tl.disables.filter((d) => d.slot === slot && stops(d.kind, use));
   return (t) => mine.some((d) => t >= d.t && t < d.t + d.d);
+}
+
+/** a death counts as "had it and did not press it" only with this much free time (not stopped)
+ *  in the last DEATH_WINDOW seconds (ADR-072). */
+export const DEATH_WINDOW = 5;
+export const FREE_MIN = 1;
+/** seconds in [from, to) not stopped by `off`. */
+export function freeSeconds(off: (t: number) => boolean, from: number, to: number, step = 0.25): number {
+  let free = 0;
+  for (let t = from; t < to; t += step) if (!off(t)) free += step;
+  return free;
 }

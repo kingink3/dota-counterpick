@@ -205,8 +205,8 @@ export function analyseBattles(
   itemLabel: (k: string) => string,
   ultIds: Set<number> = new Set(),
   health?: StratzHealth,
-  /** from the replay (ADR-045): you are stunned / silenced / hexed... at t. */
-  disabled?: (t: number) => boolean,
+  /** from the replay (ADR-045/072): spells / items of yours stopped at t (stun, silence, hex...). */
+  disabled?: (t: number, use: "ability" | "item") => boolean,
 ): BattleReport | undefined {
   const pb = me.playbackData as (StratzMe["playbackData"] & {
     playerUpdateHealthEvents?: Array<{ time: number; hp: number; maxHp: number; mp?: number | null; maxMp?: number | null }> | null;
@@ -380,7 +380,7 @@ export function analyseBattles(
       };
       for (let t = from; t < to; t += STEP) {
         const castNow = times.some((x) => x >= t && x < t + STEP);
-        if (deadAt(t) || !availAt(t) || disabled?.(t)) {
+        if (deadAt(t) || !availAt(t) || disabled?.(t, kind)) {
           close(false);
           continue;
         }
@@ -498,7 +498,13 @@ export function analyseBattles(
         f.deep = mine.isRadiant ? s > 268 : s < 244;
       }
       const lastCast = Math.max(-Infinity, ...casts.map((c) => c.time).filter((x) => x <= died.t), ...itemUses.map((u) => u.t).filter((x) => x <= died.t));
-      f.silentDeath = died.t - lastCast > 10 && died.t - g[0]!.t >= 4;
+      // stunned / hexed through the last 10 s: nothing could be cast (ADR-072)
+      let free = 10;
+      if (disabled) {
+        free = 0;
+        for (let t = died.t - 10; t < died.t; t += 0.25) if (!(disabled(t, "ability") && disabled(t, "item"))) free += 0.25;
+      }
+      f.silentDeath = died.t - lastCast > 10 && died.t - g[0]!.t >= 4 && free >= 1;
     }
     return f;
   });
