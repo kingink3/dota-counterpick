@@ -4,7 +4,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { loadKB } from "../src/kb.js";
 import type { ItemStats } from "../src/item-plan.js";
-import { GROWTH, openPlayer, reviewMatch, trends, type Benchmarks, type Ids, type MatchData, type MatchReview } from "../src/review.js";
+import { battleFindings, GROWTH, openPlayer, reviewMatch, trends, type Benchmarks, type Ids, type MatchData, type MatchReview } from "../src/review.js";
 import { analyseBattles, castRate } from "../src/review-battles.js";
 
 const kb = loadKB();
@@ -371,4 +371,17 @@ test("cast chances skip orbs, toggles and charge abilities (Glaives of Wisdom is
   }
   // real spells stay
   for (const k of ["rubick_telekinesis", "rubick_fade_bolt", "silencer_last_word", "silencer_curse_of_the_silent", "silencer_global_silence", "lion_impale", "ogre_magi_bloodlust"]) assert.equal(castChanceAbility(ab(k) as never), true, k);
+});
+
+test("silent battles (ADR-073): only battles you took part in, lived through, with a 2+ s chance", () => {
+  const use = (missed: number) => ({ name: "Stun", kind: "ability" as const, use: "enemy" as const, battles: 1, casts: 0, windows: missed, used: 0, missed, idle: 3, longest: 3, ready: 5, manaShort: 0, alive: 10, weight: 2 as const });
+  const battle = (o: Partial<{ died: boolean; engaged: boolean; missed: number }>) => ({ from: 100, to: 115, died: o.died ?? false, kills: 0, assists: 1, engaged: o.engaged ?? true, uses: [use(o.missed ?? 1)] });
+  const ids = (bs: ReturnType<typeof battle>[]) => battleFindings({ battles: bs, totals: [], targets: [], allyHealth: false } as never).map((f) => f.id);
+  assert.ok(ids([battle({}), battle({})]).includes("silent_battles"));
+  // near a clash, only losing HP to creeps / a tower: not yours
+  assert.ok(!ids([battle({ engaged: false }), battle({ engaged: false })]).includes("silent_battles"));
+  // died there: silent_death judges it (with disables from the replay)
+  assert.ok(!ids([battle({ died: true }), battle({ died: true })]).includes("silent_battles"));
+  // nothing was ready with an enemy in reach
+  assert.ok(!ids([battle({ missed: 0 }), battle({ missed: 0 })]).includes("silent_battles"));
 });

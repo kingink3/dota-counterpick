@@ -88,6 +88,9 @@ export interface Battle {
   deep?: boolean;
   /** nothing cast in the last 10 s before dying while alive. */
   silentDeath?: boolean;
+  /** a kill, assist or death of yours, or a spell of yours on an enemy hero (ADR-073): you
+   *  were in it, not just near a clash while losing HP to creeps / a tower. */
+  engaged?: boolean;
   enemiesNear?: number;
   alliesNear?: number;
 }
@@ -226,7 +229,7 @@ export function analyseBattles(
   const SLOTS = ["item0", "item1", "item2", "item3", "item4", "item5"];
 
   // --- battles ---------------------------------------------------------------------
-  const anchors: Array<{ t: number; kind: "death" | "kill" | "assist" | "hit" }> = [
+  const anchors: Array<{ t: number; kind: "death" | "kill" | "assist" | "hit"; cast?: boolean }> = [
     ...deaths.map((d) => ({ t: d.time, kind: "death" as const })),
     ...kills.map((k) => ({ t: k.time, kind: "kill" as const })),
     ...assists.map((a) => ({ t: a.time, kind: "assist" as const })),
@@ -236,7 +239,7 @@ export function analyseBattles(
     if (hp[i]!.maxHp > 0 && hp[j]!.hp - hp[i]!.hp >= 0.15 * hp[i]!.maxHp) anchors.push({ t: hp[i]!.time, kind: "hit" });
   }
   const enemyHeroes = new Set(summary.players.filter((p) => p.isRadiant !== me.isRadiant).map((p) => p.heroId));
-  for (const c of casts) if (c.target && enemyHeroes.has(c.target)) anchors.push({ t: c.time, kind: "hit" });
+  for (const c of casts) if (c.target && enemyHeroes.has(c.target)) anchors.push({ t: c.time, kind: "hit", cast: true });
   anchors.sort((a, b) => a.t - b.t);
   const groups: Array<typeof anchors> = [];
   for (const a of anchors) {
@@ -471,6 +474,7 @@ export function analyseBattles(
       died: !!died,
       kills: g.filter((a) => a.kind === "kill").length,
       assists: g.filter((a) => a.kind === "assist").length,
+      engaged: g.some((a) => a.kind !== "hit" || a.cast === true),
       uses: uses.sort((a, b) => b.missed - a.missed || b.idle - a.idle),
       allies: positions ? allies : undefined,
       enemies: positions ? enemies : undefined,

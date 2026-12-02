@@ -1130,7 +1130,7 @@ export function reviewMatch(d: MatchData, account: number, ctx: ReviewContext): 
   };
 }
 
-function battleFindings(b: BattleReport, position?: number, replay = false): Finding[] {
+export function battleFindings(b: BattleReport, position?: number, replay = false): Finding[] {
   const out: Finding[] = [];
   const n = b.battles.length;
   const s = (x: number) => `${Math.round(x)} s`;
@@ -1169,9 +1169,12 @@ function battleFindings(b: BattleReport, position?: number, replay = false): Fin
       detail: "Off cooldown but not enough mana: Arcane Boots / Clarity / a Soul Ring, or skip the harass before a fight.",
     });
   }
-  const silent = b.battles.filter((f) => f.uses.length && f.uses.every((u) => u.casts === 0) && f.to - f.from >= 8);
+  // ADR-073: only battles you took part in (a kill / assist, or a spell on an enemy hero) and
+  // lived through, with a real chance: something ready 2+ s with an enemy in reach (or an allied
+  // core in trouble) - not "standing near a clash". Battles you died in: silent_death (ADR-072).
+  const silent = b.battles.filter((f) => f.engaged !== false && !f.died && f.uses.length && f.uses.every((u) => u.casts === 0) && f.uses.some((u) => u.missed > 0) && f.to - f.from >= 8);
   if (silent.length >= 2) {
-    out.push({ id: "silent_battles", area: "battles", severity: clamp(0.08 * silent.length, 0.2, 0.4), title: `${silent.length} of ${n} battles without a single spell or item`, detail: "You were there, alive, and cast nothing.", times: silent.map((f) => f.from + 5) });
+    out.push({ id: "silent_battles", area: "battles", severity: clamp(0.08 * silent.length, 0.2, 0.4), title: `${silent.length} of ${n} battles without a single spell or item`, detail: "You took part (kill or assist) and survived; something was ready 2+ s with an enemy in reach, and you cast nothing.", times: silent.map((f) => f.from + 5) });
   }
   const deathsIn = b.battles.filter((f) => f.died);
   const silentDeaths = deathsIn.filter((f) => f.silentDeath);
