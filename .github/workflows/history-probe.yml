@@ -1,0 +1,31 @@
+# History probe (player report, 2026-12-07): how many of the token owner's matches each
+# source holds (OpenDota basic history, STRATZ parsed matches) and which fields old
+# matches carry. Counts, shares and flags only in the log and the job summary; nothing
+# is stored or pushed. STRATZ allows 2 IP addresses per 15 minutes: shares its queue.
+name: History probe
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stratz
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Probe the sources
+        env:
+          STRATZ_TOKEN: ${{ secrets.STRATZ_TOKEN }}
+        run: npx tsx scripts/history-probe.ts
