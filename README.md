@@ -186,7 +186,7 @@ Linken's / Aeon Disk are the honest answers. Output lands in `EngineResult.defen
 | `data/item_traits.yaml` | what holding an item adds to an enemy hero (BKB, Butterfly, Linken's…) - ADR-024 |
 | `data/combos.yaml` | curated combos (Infest + initiators, Surge + Doom…); listed before wiki combos (ADR-021) |
 | `data/wiki-counters.json` | scraped Fandom wiki counters + synergies (generated, CC-BY-SA) |
-| `data/matchups.json` | hero-vs-hero win rates (stat layer, from OpenDota; generated) |
+| `data/matchups.json` | hero-vs-hero and hero-with-hero win rates (stat layer, STRATZ Crusader-Archon + Legend-Ancient; generated) |
 | `scripts/scrape-counters.ts` | wiki `/Counters` scraper → `wiki-counters.json` |
 | `data/defense.yaml` | defensive layer: enemy threat tool → item to build |
 | `data/roster.json` | full hero roster for the picker (name/attr; generated) |
@@ -212,14 +212,14 @@ Linken's / Aeon Disk are the honest answers. Output lands in `EngineResult.defen
 | `scripts/howdoiplay-review.ts` | `npm run review:howdoiplay -- --site <clone>`: counters named on howdoiplay.com that the engine does not suggest (review aid, ADR-021) |
 | `test/engine.test.ts` | behavior + guard tests |
 
-## Not in this MVP (by ADR)
+## Statistics sources
 
-- Bracket/positional matchup granularity - Phase 3 (STRATZ, ADR-005). Win rates now come
-  from STRATZ, Crusader-Archon + Legend-Ancient (thousands of games per pair); the UI
-  shows the games-weighted aggregate vs the whole enemy team plus the sample size.
-  `data/matchups.json` is built by `scripts/build-stratz-matchups.ts` (OpenDota fallback:
-  `scripts/build-matchups.ts`).
-- Input UI (hero grid) - separate, sits behind the same `DraftState` (ADR-002).
+- Matchups and synergies: STRATZ, Crusader-Archon + Legend-Ancient (thousands of games per
+  pair), built by `scripts/build-stratz-matchups.ts` (OpenDota fallback:
+  `scripts/build-matchups.ts`). Not split by position (ADR-005).
+- Benchmarks (match review) and item plans by position: STRATZ, same brackets; item phases,
+  timings: OpenDota; game-length curves: STRATZ (OpenDota fallback). When to refresh:
+  `PATCH_RUNBOOK.md`.
 
 Weights in the KB are calibrated expert estimates, not measurements; the first engine
 run is expected to surface where to tune them (ADR-011).
@@ -350,7 +350,8 @@ Supabase, ADR-047) to keep it on every device.
 
 Mark the hero you play (★) and your position: the Game tab shows the plan next to the
 timers.
-- **Start / Lane / Core / Late** are the hero's usual items, from OpenDota statistics.
+- **Start / Lane / Core / Late** are the hero's usual items at your position (STRATZ, our
+  brackets), with OpenDota statistics where STRATZ has none.
 - **For this draft** holds the engine's counter items, each with its reason. A cheap
   counter goes into the lane, an expensive one after the first core item. A late item
   this draft calls for first (BKB vs a disable lineup) moves up into the core.
@@ -361,8 +362,8 @@ timers.
   snowball from a good start rather than a power spike (ADR-037).
 - Items in your inventory (bottom HUD, your hero selected) get a ✓.
 
-Data: Actions -> "Fetch OpenDota stats" -> `opendota-raw` branch -> `scripts/build-item-stats.ts`
--> `data/item-stats.json`.
+Data: Actions -> "Fetch OpenDota stats" -> `opendota-raw` branch and "Fetch STRATZ stats" ->
+`stratz-raw` branch -> `scripts/build-item-stats.ts` -> `data/item-stats.json`.
 
 ## Hosted build (GitHub Pages, password-protected) — ADR-019
 
