@@ -427,8 +427,12 @@ test("blunted: health-based damage is penalised into Medusa, but mana burn pierc
   const nyx = rec(r.heroes, "nyx_assassin");
   assert.ok(nyx, "Nyx recommended vs Medusa");
   assert.ok(!nyx.reasons.some((x) => x.basis === "risk" && x.resistance === "mana_shield"), "Nyx carries mana_burn -> not blunted");
-  const top = r.heroes.slice(0, 5).map((h) => h.code);
-  assert.ok(top.includes("anti_mage") && top.includes("nyx_assassin"), `mana burners lead vs Medusa: ${top}`);
+  // the mechanism leads on the KB side; the measured matchups (ADR-061) decide the final order,
+  // so the burners only have to stay near the top there (7.42a data: Nyx 56% on ~440 games)
+  const lift = byKbLift(r.heroes).slice(0, 5);
+  assert.ok(lift.includes("anti_mage") && lift.includes("nyx_assassin"), `mana burners lead the KB lift vs Medusa: ${lift}`);
+  const top = r.heroes.slice(0, 10).map((h) => h.code);
+  assert.ok(top.includes("anti_mage") && top.includes("nyx_assassin"), `mana burners in the top 10 vs Medusa: ${top}`);
 });
 
 test("two-sided terms are capped per enemy and never make coverage", () => {
@@ -526,10 +530,20 @@ test("Mana Shield: lifesteal and minus armor do not work, mana burn does", () =>
       assert.ok(h.reasons.some((x) => x.tool === "armor_reduction" && x.resistance === "mana_shield" && x.contribution < 0), `${h.code}: minus armor blunted`);
     }
   }
-  // top-3 (Invoker's Deafening Blast disarm joined them once his tools were completed, 2026-11-05)
-  const top3 = r.heroes.slice(0, 3).map((h) => h.code);
-  assert.ok(top3.includes("anti_mage") && top3.includes("nyx_assassin"), top3.join(","));
+  // KB lift top-3 (Invoker's Deafening Blast disarm joined them once his tools were completed,
+  // 2026-11-05); the final order is the measured matchups' (ADR-061): top 10 there
+  const lift3 = byKbLift(r.heroes).slice(0, 3);
+  assert.ok(lift3.includes("anti_mage") && lift3.includes("nyx_assassin"), lift3.join(","));
+  const top = r.heroes.slice(0, 10).map((h) => h.code);
+  assert.ok(top.includes("anti_mage") && top.includes("nyx_assassin"), top.join(","));
 });
+
+/** heroes by their KB lift over their own baseline (kb - baseline, summed over the enemies):
+ *  the mechanics alone, without the measured matchups that the final score blends in. */
+function byKbLift(heroes: Array<{ code: string; edge?: { byEnemy: Array<{ kb: number; baseline: number }> } }>): string[] {
+  const lift = (h: (typeof heroes)[number]) => (h.edge?.byEnemy ?? []).reduce((a, b) => a + b.kb - b.baseline, 0);
+  return [...heroes].sort((a, b) => lift(b) - lift(a)).map((h) => h.code);
+}
 
 test("no mana pool: mana burn is blunted into Huskar", () => {
   const r = engine.recommend({ enemyHeroes: ["huskar"] });

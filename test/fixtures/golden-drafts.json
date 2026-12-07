@@ -19,10 +19,10 @@
       "expect": {
         "heroes": [
           "slark",
-          "drow_ranger",
-          "templar_assassin",
           "viper",
-          "troll_warlord"
+          "naga_siren",
+          "razor",
+          "anti_mage"
         ],
         "items": [
           "silver_edge",
@@ -54,11 +54,11 @@
       },
       "expect": {
         "heroes": [
-          "kunkka",
+          "sand_king",
+          "primal_beast",
           "earthshaker",
-          "lycan",
-          "legion_commander",
-          "tidehunter"
+          "dawnbreaker",
+          "lycan"
         ],
         "items": [
           "abyssal_blade",
@@ -90,24 +90,24 @@
       },
       "expect": {
         "heroes": [
-          "ember_spirit",
-          "outworld_destroyer",
           "necrophos",
+          "huskar",
           "queen_of_pain",
-          "dragon_knight"
+          "death_prophet",
+          "outworld_destroyer"
         ],
         "items": [
           "euls_scepter",
           "orchid",
-          "black_king_bar",
           "bloodthorn",
-          "force_staff"
+          "force_staff",
+          "hurricane_pike"
         ],
         "defense": [
           "linkens_sphere",
           "lotus_orb",
-          "aeon_disk",
-          "ghost_scepter"
+          "ghost_scepter",
+          "aeon_disk"
         ],
         "damage": "mixed"
       }
@@ -126,11 +126,11 @@
       },
       "expect": {
         "heroes": [
-          "rattletrap",
           "pudge",
-          "snapfire",
+          "rubick",
+          "shadow_demon",
           "zeus",
-          "shadow_demon"
+          "rattletrap"
         ],
         "items": [
           "euls_scepter",
@@ -162,11 +162,11 @@
       },
       "expect": {
         "heroes": [
-          "shadow_fiend",
           "sven",
-          "meepo",
+          "shadow_fiend",
           "phantom_assassin",
-          "terrorblade"
+          "monkey_king",
+          "phantom_lancer"
         ],
         "items": [
           "battlefury",
@@ -198,11 +198,11 @@
       },
       "expect": {
         "heroes": [
-          "grimstroke",
+          "lion",
           "nyx_assassin",
-          "disruptor",
           "silencer",
-          "earthshaker"
+          "shadow_shaman",
+          "snapfire"
         ],
         "items": [
           "scythe_of_vyse",
@@ -264,11 +264,11 @@
       },
       "expect": {
         "heroes": [
-          "meepo",
-          "beastmaster",
-          "wraith_king",
+          "tiny",
           "bristleback",
-          "omniknight"
+          "lion",
+          "beastmaster",
+          "meepo"
         ],
         "items": [
           "gem_of_true_sight",
