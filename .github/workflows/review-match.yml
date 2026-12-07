@@ -91,9 +91,10 @@ jobs:
       - name: Start the replay parser (odota/parser)
         if: ${{ inputs.list_only != true && steps.plan.outputs.work != 'false' }}
         run: |
-          # pinned by digest when known (supply chain: a new image must not change reviews unseen);
-          # the resolved digest is printed below - copy it here after checking a new image
-          IMAGE=odota/parser
+          # pinned by digest (supply chain: a new image must not change reviews unseen). This is
+          # the image of the 2026-12-02 runs, the version every current review was made with.
+          # To move on: run with IMAGE=odota/parser once, check the reviews, copy the printed digest
+          IMAGE=odota/parser@sha256:e615dd38232b8ac6a47516787f7cdd6e8db10e92bd7354ea72c3b8ca7b1c987c
           docker run -d --name parser -p 5600:5600 "$IMAGE" >/dev/null
           echo "parser image: $(docker image inspect --format '{{index .RepoDigests 0}}' "$IMAGE")"
           for i in $(seq 1 60); do curl -s -o /dev/null localhost:5600 && break; sleep 2; done
