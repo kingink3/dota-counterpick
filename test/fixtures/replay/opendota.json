@@ -1,0 +1,99 @@
+{
+ "match_id": 1,
+ "duration": 2366,
+ "game_mode": 2,
+ "lobby_type": 1,
+ "radiant_win": false,
+ "players": [
+  {
+   "player_slot": 0,
+   "account_id": 1000,
+   "personaname": "p0",
+   "rank_tier": 80,
+   "position_est": 4,
+   "lane_role": 2,
+   "is_roaming": true
+  },
+  {
+   "player_slot": 1,
+   "account_id": 1001,
+   "personaname": "p1",
+   "rank_tier": 80,
+   "position_est": 2,
+   "lane_role": 2,
+   "is_roaming": false
+  },
+  {
+   "player_slot": 2,
+   "account_id": 1002,
+   "personaname": "p2",
+   "rank_tier": 80,
+   "position_est": 1,
+   "lane_role": 1,
+   "is_roaming": false
+  },
+  {
+   "player_slot": 3,
+   "account_id": 1003,
+   "personaname": "p3",
+   "rank_tier": 80,
+   "position_est": 3,
+   "lane_role": 3,
+   "is_roaming": false
+  },
+  {
+   "player_slot": 4,
+   "account_id": 1004,
+   "personaname": "p4",
+   "rank_tier": 80,
+   "position_est": 5,
+   "lane_role": 1,
+   "is_roaming": false
+  },
+  {
+   "player_slot": 128,
+   "account_id": 1005,
+   "personaname": "p5",
+   "rank_tier": 80,
+   "position_est": 2,
+   "lane_role": 2,
+   "is_roaming": false
+  },
+  {
+   "player_slot": 129,
+   "account_id": 1006,
+   "personaname": "p6",
+   "rank_tier": 80,
+   "position_est": 1,
+   "lane_role": 1,
+   "is_roaming": false
+  },
+  {
+   "player_slot": 130,
+   "account_id": 1007,
+   "personaname": "p7",
+   "rank_tier": 80,
+   "position_est": 3,
+   "lane_role": 3,
+   "is_roaming": false
+  },
+  {
+   "player_slot": 131,
+   "account_id": 1008,
+   "personaname": "p8",
+   "rank_tier": 80,
+   "position_est": 4,
+   "lane_role": 3,
+   "is_roaming": false
+  },
+  {
+   "player_slot": 132,
+   "account_id": 1009,
+   "personaname": "p9",
+   "rank_tier": 80,
+   "position_est": 5,
+   "lane_role": 1,
+   "is_roaming": false
+  }
+ ]
+}
