@@ -186,6 +186,9 @@ export function indexKB(raw: RawKB): KnowledgeBase {
     if (d.pierced_by && !knownTools.has(d.pierced_by)) {
       warnings.push(`defense edge for "${d.item}" references unknown pierced_by tool "${d.pierced_by}"`);
     }
+    for (const h of [...(d.only ?? []), ...(d.except ?? [])]) {
+      if (!taxonomy.hero_tags[h]) warnings.push(`defense edge for "${d.item}" names unknown hero "${h}"`);
+    }
     if (d.targeted_only && !toolByCode.get(d.threat ?? "")?.targeted_by) {
       warnings.push(`defense edge for "${d.item}" is targeted_only but "${d.threat}" has no targeted_by`);
     }

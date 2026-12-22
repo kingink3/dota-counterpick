@@ -27,7 +27,7 @@ meta:
   # release date of that patch (dotaconstants patch.json); statistics older than this are labelled
   # "from before patch X" in the UI (ADR-064)
   patch_date: "2026-11-24"
-  reviewed: "2026-12-22: Bex & Bogg added, targeted / area piercing disables split (ADR-075); 2026-11-28: 7.42a pass - no tag changes, numbers only except Timbersaw / Lycan notes (ADR-067); 2026-11-20: 7.42 pass - tags changed only where an ability mechanic changed (patch-notes lines in DECISIONS ADR-064); 2026-11-03: full pass on supports/flex (v0.6); 2026-11-10: rule pick weights and tags of the data-supported rules set against measured matchups (ADR-062); the other core tags carried over from the early-2026 draft"
+  reviewed: "2026-12-22: Bex & Bogg added, targeted / area disables split (ADR-075, ADR-077); 2026-11-28: 7.42a pass - no tag changes, numbers only except Timbersaw / Lycan notes (ADR-067); 2026-11-20: 7.42 pass - tags changed only where an ability mechanic changed (patch-notes lines in DECISIONS ADR-064); 2026-11-03: full pass on supports/flex (v0.6); 2026-11-10: rule pick weights and tags of the data-supported rules set against measured matchups (ADR-062); the other core tags carried over from the early-2026 draft"
   weight_semantics: >
     Membership is almost binary. weight (0.0-1.0) encodes how CENTRAL the tag is
     to the hero: 1.0 = the hero's whole identity rests on it, 0.5 = one of several
@@ -215,6 +215,7 @@ tool:
     class: mechanical
     label: "Root/leash vs mobility"
     sources_hint: ["Naga(Ensnare)", "Batrider(Lasso)", "Treant", "Hoodwink", "Shadow Shaman(Shackles)"]
+    targeted_by: [batrider, shadow_shaman, crystal_maiden, oracle]   # ADR-077: Lasso, Hex / Shackles, Frostbite, Fortune's End; the rest root an area (Overgrowth, Earthbind, Bramble Maze, Cosmic Horrors)
   - code: magic_burst
     class: mechanical
     label: "Magic burst combo"
@@ -227,9 +228,11 @@ tool:
     class: mechanical
     label: "Silence"
     sources_hint: ["Silencer(Global)", "Drow", "Night Stalker", "Orchid", "Disruptor(Glimpse-tempo)"]
+    targeted_by: [skywrath_mage, grimstroke]   # ADR-077: Ancient Seal, Phantom's Embrace; Global Silence, Gust, Smoke Screen, Static Storm are areas
   - code: lockdown_early
     class: strategic
     label: "Early lane control/ganks"
+    targeted_by: [sven, wraith_king, chaos_knight, alchemist, muerta, storm_spirit, lion, ancient_apparition, lich, marci, ogre_magi, rubick, spirit_breaker, tusk, winter_wyvern, witch_doctor]   # ADR-077: the stun / hex that opens the kill is cast on a unit; Ravage, Hoof Stomp, Burrowstrike, Light Strike Array, Sacred Arrow go past a spell block
   - code: early_pressure
     class: strategic
     label: "Early map pressure"

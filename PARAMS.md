@@ -16,10 +16,10 @@ other choices; *expert* - a judgement, to be calibrated first where sensitivity 
 
 | Parameter | Value | Kind | Range | Heroes top-5 kept (lo / hi) | Heroes #1 changed | Items top-5 kept | Items #1 changed | Plan top-5 kept | Sensitivity |
 |---|---|---|---|---|---|---|---|---|---|
-| `PLAN_STRONG_SCORE` | 2 | expert | 1.4 – 2.7 | 100% / 100% | 0% / 0% | 100% / 100% | 0% / 0% | 95% / 65% | **high** |
+| `PLAN_STRONG_SCORE` | 2 | expert | 1.4 – 2.7 | 100% / 100% | 0% / 0% | 100% / 100% | 0% / 0% | 94% / 64% | **high** |
 | `STAT_PRIOR_GAMES` | 2250 | derived | 850 – 3400 | 78% / 92% | 27% / 12% | 100% / 100% | 0% / 0% | 100% / 100% | **high** |
 | `SYN_DATA_WEIGHT` | 0.6 | derived | 0.4 – 0.8 | 81% / 88% | 22% / 23% | 100% / 100% | 0% / 0% | 100% / 100% | **high** |
-| `TARGET_FLOOR` | 0.5 | expert | 0.35 – 0.75 | 96% / 98% | 8% / 3% | 95% / 93% | 3% / 13% | 86% / 99% | medium |
+| `TARGET_FLOOR` | 0.5 | expert | 0.35 – 0.75 | 96% / 98% | 8% / 3% | 95% / 93% | 3% / 13% | 87% / 99% | medium |
 | `ROLE_FLOOR` | 0.6 | expert | 0.4 – 0.8 | 93% / 91% | 10% / 5% | 100% / 100% | 0% / 0% | 100% / 100% | medium |
 | `KB_PP_PER_POINT` | 1.8 | derived | 1.2 – 2.4 | 93% / 92% | 12% / 8% | 100% / 100% | 0% / 0% | 100% / 100% | medium |
 | `TEAM_KB_SCALE` | 0.1 | derived | 0 – 0.5 | 98% / 92% | 2% / 5% | 100% / 100% | 0% / 0% | 100% / 100% | medium |
@@ -28,11 +28,11 @@ other choices; *expert* - a judgement, to be calibrated first where sensitivity 
 | `ROLE_DATA_SHARE` | 0.2 | design | 0.15 – 0.3 | 96% / 96% | 3% / 5% | 100% / 100% | 0% / 0% | 100% / 100% | low |
 | `BUY_RARE` | 0.01 | expert | 0.005 – 0.02 | 100% / 100% | 0% / 0% | 100% / 100% | 0% / 0% | 99% / 96% | low |
 | `BUY_FIT_SOME` | 0.6 | expert | 0.5 – 0.8 | 100% / 100% | 0% / 0% | 100% / 100% | 0% / 0% | 96% / 100% | low |
-| `STACK_DECAY` | 0.5 | expert | 0.35 – 0.75 | 98% / 97% | 0% / 3% | 98% / 98% | 8% / 4% | 98% / 99% | low |
+| `STACK_DECAY` | 0.5 | expert | 0.35 – 0.75 | 98% / 97% | 0% / 3% | 98% / 98% | 8% / 4% | 97% / 99% | low |
 | `RESIST_WEIGHT` | 1 | design | 0.7 – 1.2 | 98% / 99% | 0% / 5% | 100% / 100% | 0% / 0% | 100% / 100% | low |
 | `BLUNT_WEIGHT` | 0.6 | expert | 0.4 – 0.8 | 98% / 98% | 2% / 2% | 99% / 99% | 1% / 0% | 100% / 99% | low |
 | `TEAM_FULL_AT` | 3 | design | 2 – 4 | 99% / 100% | 2% / 0% | 100% / 100% | 0% / 0% | 100% / 100% | low |
-| `SELF_TOOL` | 0.5 | expert | 0.4 – 0.7 | 100% / 100% | 0% / 0% | 100% / 99% | 2% / 0% | 99% / 99% | low |
+| `SELF_TOOL` | 0.5 | expert | 0.4 – 0.7 | 100% / 100% | 0% / 0% | 100% / 99% | 2% / 0% | 99% / 100% | low |
 | `MID_CARRY_ATTACK` | 0.6 | expert | 0.5 – 0.7 | 100% / 100% | 0% / 0% | 100% / 99% | 0% / 1% | 100% / 99% | low |
 | `PLAN_ITEM_FIT_MIN` | 0.6 | design | 0.5 – 0.7 | 100% / 100% | 0% / 0% | 100% / 100% | 0% / 0% | 100% / 99% | low |
 | `ALLY_BUYS_SCALE` | 0.5 | expert | 0.3 – 0.7 | 100% / 100% | 0% / 0% | 100% / 100% | 0% / 0% | 100% / 99% | low |

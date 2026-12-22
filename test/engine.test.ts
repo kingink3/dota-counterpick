@@ -576,6 +576,26 @@ test("ADR-075: a spell block answers targeted piercing disables only", () => {
   assert.ok(piercing("sven", "linkens_sphere", { sven: ["abyssal_blade"] }), "Abyssal Blade is a targeted stun");
 });
 
+test("ADR-077: Linken's / Lotus vs stuns, roots and nukes - only what is cast on a unit", async () => {
+  const { resolve } = await import("../src/resolver.js");
+  const why = (enemy: string, item: string) =>
+    engine.recommend({ enemyHeroes: [enemy] }).defense.find((r) => r.code === item)?.reasons.map((r) => r.tool) ?? [];
+  for (const h of ["lion", "sven", "chaos_knight", "batrider", "shadow_shaman"]) assert.ok(why(h, "linkens_sphere").length, `Linken's vs ${h}`);
+  for (const h of ["tidehunter", "centaur_warrunner", "sand_king", "mirana", "meepo", "treant", "bex"]) assert.deepEqual(why(h, "linkens_sphere"), [], `no Linken's vs ${h}`);
+  assert.ok(why("lina", "lotus_orb").includes("magic damage"), "Laguna Blade is reflected");
+  assert.ok(!why("sand_king", "lotus_orb").includes("magic damage"), "Epicenter is not");
+  assert.deepEqual(why("bex", "lotus_orb"), ["lockdown_root"], "Lotus dispels the Cosmic Horrors root, reflects nothing");
+  assert.deepEqual(why("slark", "lotus_orb"), [], "Pounce cannot be dispelled");
+  // the mirror: an enemy's Linken's blunts Doom, not Berserker's Call
+  const geared = resolve(engine.kb, { enemyHeroes: ["sniper"], enemyItems: { sniper: ["linkens_sphere"] } }, { all: true });
+  const blunted = (h: string, tool: string) => geared.heroes.find((r) => r.code === h)?.reasons.some((x) => x.resistance === "spell_block" && x.tool === tool) ?? false;
+  assert.ok(blunted("pudge", "bkb_piercing_disable"), "Dismember is blocked");
+  for (const h of ["axe", "magnus", "treant", "enigma"]) {
+    assert.ok(geared.heroes.some((r) => r.code === h), `${h} is listed`);
+    assert.ok(!blunted(h, "bkb_piercing_disable") && !blunted(h, "lockdown_root"), h);
+  }
+});
+
 test("Bex & Bogg: in the KB, nothing of hers pierces BKB, break and BKB answer her", () => {
   const r = engine.recommend({ enemyHeroes: ["bex"] });
   assert.deepEqual(r.uncovered, []);

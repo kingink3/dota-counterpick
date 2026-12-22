@@ -516,7 +516,7 @@ function resolveDefense(
     const targetedBy = d.targeted_only ? kb.toolByCode.get(d.threat!)?.targeted_by : undefined;
     // per-enemy threat magnitude: a specific tool, or the broad damage school.
     const threatOf = (enemy: string): number => {
-      if (d.except?.includes(enemy)) return 0;
+      if (d.except?.includes(enemy) || (d.only && !d.only.includes(enemy))) return 0;
       if (d.school) {
         const x = dealt.perHero.get(enemy)?.[d.school] ?? 0;
         return x >= SCHOOL_THREAT_MIN ? round(x * schoolScale) : 0;
@@ -1143,6 +1143,9 @@ function scoreTwoSided(subject: Subject, kb: KnowledgeBase, census: Census, out:
       if ((kb.resistPiercedBy.get(code) ?? []).some((t) => (subject.toolTable[t] ?? 0) > 0)) continue;
       for (const [toolCode, tw] of Object.entries(subject.toolTable)) {
         if (tw <= 0) continue;
+        // ADR-077: their Linken's does not meet a hero's area disable (Call, Overgrowth)
+        const targetedBy = kb.toolByCode.get(toolCode)?.targeted_by;
+        if (code === "spell_block" && subject.kind === "hero" && targetedBy && !targetedBy.includes(subject.code)) continue;
         for (const re of kb.resistEdgesByTool.get(toolCode) ?? []) {
           if (re.resistance !== code) continue;
           risk.push({

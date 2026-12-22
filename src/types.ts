@@ -279,6 +279,8 @@ export interface DefenseEdge {
   /** enemies this item does NOT answer despite matching the threat (Ghost Scepter
    *  vs Muerta's Pierce the Veil, which hits ethereal targets) - ADR-022. */
   except?: string[];
+  /** the item answers only these enemies (Lotus vs targeted nukes) - ADR-077. */
+  only?: string[];
   /** enemy tool that goes through this item (BKB vs bkb_piercing_disable): the more of
    *  it their lineup has, the less the item is worth (ADR-059, P.PIERCE_DISCOUNT). */
   pierced_by?: string;

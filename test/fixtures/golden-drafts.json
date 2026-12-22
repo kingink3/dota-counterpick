@@ -141,8 +141,8 @@
         ],
         "defense": [
           "ghost_scepter",
-          "lotus_orb",
           "heavens_halberd",
+          "lotus_orb",
           "crimson_guard"
         ],
         "damage": "physical"
@@ -178,8 +178,8 @@
         "defense": [
           "ghost_scepter",
           "assault_cuirass",
-          "linkens_sphere",
-          "heavens_halberd"
+          "heavens_halberd",
+          "blade_mail"
         ],
         "damage": "physical"
       }
@@ -214,8 +214,8 @@
         "defense": [
           "glimmer_cape",
           "pipe_of_insight",
-          "lotus_orb",
-          "force_staff"
+          "force_staff",
+          "lotus_orb"
         ],
         "damage": "magic"
       }
