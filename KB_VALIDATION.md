@@ -18,10 +18,10 @@ gap = win rate of the pair minus the rate expected from both heroes' base rates,
 | Min games | Pairs | Spearman (lift vs gap) |
 |---|---|---|
 | 1000 | 7818 | 0.174 |
-| 5000 | 732 | 0.199 |
+| 5000 | 732 | 0.200 |
 | 15000 | 2 | 1.000 |
 
-Mean gap by KB lift: bottom 10% -0.60 pp, middle -0.06 pp, top 10% +0.91 pp, top 2% +1.76 pp.
+Mean gap by KB lift: bottom 10% -0.61 pp, middle -0.06 pp, top 10% +0.91 pp, top 2% +1.73 pp.
 
 Measured counters (gap ≥ +4 pp): 121; the KB lifts them by ≥ 0.2 in 51%.
 Strong KB claims (lift ≥ 0.6): 88; gap > +1 pp in 63%, gap < -1 pp in 6%.
@@ -75,7 +75,7 @@ Heroes that behave like carriers of a tag they do not have (mean gap ≥ +1 pp a
 
 ### aoe_clear → illusion_based
 
-Carriers now: tool 35, reliance 5 (Spectre, Terrorblade, Phantom Lancer, Naga Siren, Chaos Knight).
+Carriers now: tool 36, reliance 5 (Spectre, Terrorblade, Phantom Lancer, Naga Siren, Chaos Knight).
 
 - Beat the illusion_based heroes without having `aoe_clear`: Wisp +5.2, Necrophos +2.6, Anti Mage +2.1.
 - Lose to the `aoe_clear` heroes without having illusion_based: Broodmother +1.5, Beastmaster +1.4.
@@ -96,7 +96,7 @@ Carriers now: tool 3, reliance 12 (Medusa, Phantom Lancer, Morphling, Wraith Kin
 
 ### aoe_clear → summon_clearable
 
-Carriers now: tool 35, reliance 11 (Wraith King, Meepo, Beastmaster, Lycan, Broodmother, Enigma, Visage, Natures Prophet, Chen, Enchantress, Venomancer).
+Carriers now: tool 36, reliance 11 (Wraith King, Meepo, Beastmaster, Lycan, Broodmother, Enigma, Visage, Natures Prophet, Chen, Enchantress, Venomancer).
 
 - Beat the summon_clearable heroes without having `aoe_clear`: Phantom Lancer +1.9.
 - Lose to the `aoe_clear` heroes without having summon_clearable: Phantom Lancer +2.5, Chaos Knight +1.4.
@@ -120,7 +120,7 @@ Carriers now: tool 35, reliance 11 (Wraith King, Meepo, Beastmaster, Lycan, Broo
 | Undying | Spectre | +4.9 | 2.1k | 0.00 | +0.04 |
 | Outworld Destroyer | Primal Beast | +6.6 | 1.1k | 0.00 | -0.16 |
 | Phantom Lancer | Clinkz | +6.0 | 1.3k | 0.12 | +0.02 |
-| Lifestealer | Techies | +4.1 | 2.8k | 0.37 | +0.12 |
+| Lifestealer | Techies | +4.1 | 2.8k | 0.37 | +0.11 |
 | Necrophos | Phantom Lancer | +4.2 | 2.7k | 0.00 | -0.13 |
 | Slark | Ember Spirit | +5.7 | 1.4k | 0.44 | +0.18 |
 | Phantom Assassin | Ringmaster | +4.4 | 2.3k | 0.11 | +0.03 |
@@ -151,4 +151,4 @@ Carriers now: tool 35, reliance 11 (Wraith King, Meepo, Beastmaster, Lycan, Broo
 | Hero | Against | Gap, pp | Games | KB | Lift |
 |---|---|---|---|---|---|
 | Anti Mage | Tiny | -2.3 | 1.4k | 0.88 | +0.69 |
-| Axe | Enigma | -1.7 | 1.1k | 0.82 | +0.72 |
+| Axe | Enigma | -1.7 | 1.1k | 0.82 | +0.71 |

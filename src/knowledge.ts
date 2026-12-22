@@ -155,6 +155,12 @@ export function indexKB(raw: RawKB): KnowledgeBase {
     else edgesByTool.set(edge.tool, [edge]);
   }
 
+  for (const t of taxonomy.tool) {
+    for (const h of t.targeted_by ?? []) {
+      if (!taxonomy.hero_tags[h]?.tool?.[t.code]) warnings.push(`tool "${t.code}" targeted_by "${h}", which does not carry it`);
+    }
+  }
+
   for (const item of items) {
     for (const toolCode of Object.keys(item.tool)) {
       if (!knownTools.has(toolCode)) {
@@ -179,6 +185,9 @@ export function indexKB(raw: RawKB): KnowledgeBase {
     }
     if (d.pierced_by && !knownTools.has(d.pierced_by)) {
       warnings.push(`defense edge for "${d.item}" references unknown pierced_by tool "${d.pierced_by}"`);
+    }
+    if (d.targeted_only && !toolByCode.get(d.threat ?? "")?.targeted_by) {
+      warnings.push(`defense edge for "${d.item}" is targeted_only but "${d.threat}" has no targeted_by`);
     }
     if (!d.threat && !d.school) {
       warnings.push(`defense edge for "${d.item}" has neither threat nor school`);

@@ -1,6 +1,6 @@
 {
   "note": "written by npm run patch:check - ability names in wiki-counters.json that are not in the current game",
-  "constants": "10.9.0",
+  "constants": "10.10.0",
   "names": [
     "+275 Attack Range",
     "Death Pact Steal creep abilities",

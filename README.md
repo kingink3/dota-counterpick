@@ -1,7 +1,7 @@
 # Dota Counter-Pick
 
 Explainable counter-pick, item-plan, in-game and match-review tool for Dota 2. The
-knowledge base ([`taxonomy.yaml`](taxonomy.yaml), `data/*.yaml`) covers all 127 heroes and
+knowledge base ([`taxonomy.yaml`](taxonomy.yaml), `data/*.yaml`) covers all 128 heroes and
 gives every recommendation its *mechanism*.
 
 **Hero picks (ADR-061).** The score is an estimated win-rate edge against the draft, in
@@ -45,7 +45,7 @@ Hero/enemy codes are the keys of `hero_tags:` in `taxonomy.yaml` (e.g. `riki`,
 `phantom_lancer`, `storm_spirit`).
 
 The web UI is a framework-free reactive picker laid out like the in-game draft screen:
-the **full Dota roster** (127 heroes, from `data/roster.json`) in four attribute columns
+the **full Dota roster** (128 heroes, from `data/roster.json`) in four attribute columns
 (Str / Agi / Int / Universal), searchable, with portraits (self-hosted in `web/heroes/`),
 a selected-enemy strip, and a role filter. Click enemy heroes, optionally pick your role,
 and the ranked + explained recommendations recompute on every change (ADR-002).

@@ -21,6 +21,9 @@ import { heroValveName } from "../src/web/hero-art.js";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
+/** OpenDota's name where it differs from the client's. */
+const LABEL: Record<string, string> = { Bex: "Bex & Bogg", "Ring Master": "Ringmaster", "Outworld Devourer": "Outworld Destroyer" };
+
 interface ODHero {
   name: string; // npc_dota_hero_antimage
   localized_name: string;
@@ -47,7 +50,7 @@ async function main(): Promise<void> {
   const heroes = od
     .map((h) => ({
       valve: h.name.replace(/^npc_dota_hero_/, ""),
-      label: h.localized_name,
+      label: LABEL[h.localized_name] ?? h.localized_name,
       attr: h.primary_attr,
       // melee / ranged: item fit (data/item_fit.yaml melee_only / ranged_only)
       attack: h.attack_type === "Ranged" ? "ranged" : "melee",

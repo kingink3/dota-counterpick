@@ -27,7 +27,7 @@ meta:
   # release date of that patch (dotaconstants patch.json); statistics older than this are labelled
   # "from before patch X" in the UI (ADR-064)
   patch_date: "2026-11-24"
-  reviewed: "2026-11-28: 7.42a pass - no tag changes, numbers only except Timbersaw / Lycan notes (ADR-067); 2026-11-20: 7.42 pass - tags changed only where an ability mechanic changed (patch-notes lines in DECISIONS ADR-064); 2026-11-03: full pass on supports/flex (v0.6); 2026-11-10: rule pick weights and tags of the data-supported rules set against measured matchups (ADR-062); the other core tags carried over from the early-2026 draft"
+  reviewed: "2026-12-22: Bex & Bogg added, targeted / area piercing disables split (ADR-075); 2026-11-28: 7.42a pass - no tag changes, numbers only except Timbersaw / Lycan notes (ADR-067); 2026-11-20: 7.42 pass - tags changed only where an ability mechanic changed (patch-notes lines in DECISIONS ADR-064); 2026-11-03: full pass on supports/flex (v0.6); 2026-11-10: rule pick weights and tags of the data-supported rules set against measured matchups (ADR-062); the other core tags carried over from the early-2026 draft"
   weight_semantics: >
     Membership is almost binary. weight (0.0-1.0) encodes how CENTRAL the tag is
     to the hero: 1.0 = the hero's whole identity rests on it, 0.5 = one of several
@@ -207,6 +207,10 @@ tool:
     class: mechanical
     label: "BKB-piercing disable"
     sources_hint: ["Doom", "Primal Roar(Beastmaster)", "Chronosphere", "Black Hole", "Global Silence", "Fiend's Grip", "Duel", "Naga(Song)"]
+    # ADR-075: carriers whose piercing disable is cast ON a unit, so a spell block (Linken's,
+    # Lotus) meets it. Everyone else's is an area or a no-target cast (Berserker's Call,
+    # Chronosphere, Black Hole, Reverse Polarity) and goes past the block.
+    targeted_by: [doom, beastmaster, legion_commander, primal_beast, pudge, batrider, bane, vengeful_spirit, winter_wyvern, tusk]
   - code: lockdown_root
     class: mechanical
     label: "Root/leash vs mobility"
@@ -897,6 +901,7 @@ hero_tags:
   hoodwink:        { pos: [4], reliance: {squishy_to_burst: 0.7, mobility_dependent: 0.5, evasion: 0.4}, tool: {lockdown_root: 0.7, pickoff: 0.5, break: 0.4} }   # Bushwhack; Scurry evasion
   wisp:            { pos: [5,4], reliance: {squishy_to_burst: 0.5, spell_reliant: 0.6, mobility_dependent: 0.5}, tool: {ally_save: 0.6} }   # Io: Tether / Relocate
   jakiro:          { pos: [5,4], reliance: {low_mobility: 0.8, squishy_to_burst: 0.5, spell_reliant: 0.6}, tool: {aoe_clear: 0.6, lockdown_early: 0.5} }
+  bex:             { pos: [4,5,2], reliance: {spell_reliant: 0.7, low_mobility: 0.5, squishy_to_burst: 0.4, key_passive: 0.5, channeling_ultimate: 0.4, summon_clearable: 0.3}, tool: {lockdown_root: 0.5, lockdown_early: 0.4, interrupt: 0.3, aoe_clear: 0.5, magic_damage: 0.4} }   # TENTATIVE (new 2026-12-09, ADR-075): Bex & Bogg. Nothing pierces debuff immunity; Mouth of Madness is breakable (key_passive), Shriek is a 4 s channel, Cosmic Horrors root + fragile summons, Engorge swallows; The Howling Mass has a barrier but no stun immunity
   keeper_of_the_light: { pos: [5,4,2], reliance: {squishy_to_burst: 0.7, low_mobility: 0.5, spell_reliant: 0.7, channeling_ultimate: 0.4}, tool: {aoe_clear: 0.5, disarm: 0.4} }   # Illuminate channel; Blinding Light miss chance
   kez:             { pos: [2,1], reliance: {attack_reliant: 0.7, melee_commit: 0.6, mobility_dependent: 0.7, spell_reliant: 0.4, relies_on_invisibility: 0.3, bkb_reliant: 0.4}, tool: {silence: 0.6, physical_burst: 0.5, true_strike: 0.3, bkb_piercing_disable: 0.3}, resist: {self_dispel: 0.4} }   # TENTATIVE (7.37): Grappling Claw, Talon Toss silence, Raven's Veil invis
   largo:           { pos: [4,5], reliance: {spell_reliant: 0.8, low_mobility: 0.6, mana_dependent: 0.5, squishy_to_burst: 0.4}, tool: {lockdown_early: 0.4, pickoff: 0.3, purge: 0.5} }   # TENTATIVE (7.40): silence removes him; Rhapsody disarms himself

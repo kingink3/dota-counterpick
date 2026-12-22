@@ -513,6 +513,7 @@ function resolveDefense(
   const schoolScale = (1 + P.TARGET_FLOOR) / 2;
 
   for (const d of kb.defenseEdges) {
+    const targetedBy = d.targeted_only ? kb.toolByCode.get(d.threat!)?.targeted_by : undefined;
     // per-enemy threat magnitude: a specific tool, or the broad damage school.
     const threatOf = (enemy: string): number => {
       if (d.except?.includes(enemy)) return 0;
@@ -520,6 +521,9 @@ function resolveDefense(
         const x = dealt.perHero.get(enemy)?.[d.school] ?? 0;
         return x >= SCHOOL_THREAT_MIN ? round(x * schoolScale) : 0;
       }
+      // ADR-075: a spell block does not meet an area disable (Call, Chrono). A tool that
+      // comes from an item (Abyssal Blade) is a targeted cast.
+      if (d.targeted_only && !targetedBy?.includes(enemy) && !census.viaOf(enemy, "tool", d.threat!)) return 0;
       return census.tagsOf(enemy)!.tool?.[d.threat!] ?? 0;
     };
     // census gate: how many enemies carry the threat / deal that school.

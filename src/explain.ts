@@ -190,6 +190,7 @@ function collapse(s: string): string {
 
 /** snake_case hero code -> readable name (shared with resolver's prettifier). */
 export function heroLabel(code: string): string {
+  if (code === "bex") return "Bex & Bogg"; // Valve's short name covers only half of the duo
   return code
     .split("_")
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))

@@ -24,6 +24,8 @@
 #    weight:    score multiplier
 #    min_threat (optional): only recommend if >= N enemies carry the threat / deal school
 #    except (optional): enemy hero codes the item does NOT answer (Ghost vs Muerta)
+#    targeted_only (optional): the item only stops a spell cast ON a unit; an enemy counts
+#               only if the threat's `targeted_by` (taxonomy.yaml, tool) lists it (ADR-075)
 #    pierced_by (optional): enemy tool that goes through the item (BKB vs piercing disables)
 # =============================================================================
 
@@ -101,8 +103,8 @@ defense:
   # ---- enemy BKB-PIERCING disable (Doom / Chrono / Black Hole / Roar / Duel) ----
   #      NOTE: BKB does NOT save you here - the disables pierce immunity.
   - { threat: bkb_piercing_disable, item: linkens_sphere, label: "Linken's Sphere",
-      mechanism: "blocks a SINGLE-target piercing disable (Doom/Duel/Roar) - BKB does not hold them", weight: 1.1 }
+      mechanism: "blocks a SINGLE-target piercing disable (Doom/Duel/Roar) - BKB does not hold them", weight: 1.1, targeted_only: true }
   - { threat: bkb_piercing_disable, item: aeon_disk, label: "Aeon Disk",
       mechanism: "survives the burst after being caught in Chrono/Black Hole, where immunity is useless", weight: 1.0 }
   - { threat: bkb_piercing_disable, item: lotus_orb, label: "Lotus Orb",
-      mechanism: "reflects a single-target piercing disable back at the caster", weight: 0.6 }
+      mechanism: "reflects a single-target piercing disable back at the caster", weight: 0.6, targeted_only: true }

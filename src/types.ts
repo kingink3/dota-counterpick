@@ -31,6 +31,8 @@ export type ToolClass = "mechanical" | "strategic";
 /** subject-side axis: what we hit the enemy WITH (a hero ability or an item). */
 export interface Tool {
   code: string;
+  /** heroes whose version of this tool is cast on a unit, so a spell block stops it (ADR-075). */
+  targeted_by?: string[];
   /** mechanical = resolvable by a concrete item/skill; strategic = draft property. */
   class: ToolClass;
   label: string;
@@ -280,6 +282,9 @@ export interface DefenseEdge {
   /** enemy tool that goes through this item (BKB vs bkb_piercing_disable): the more of
    *  it their lineup has, the less the item is worth (ADR-059, P.PIERCE_DISCOUNT). */
   pierced_by?: string;
+  /** the item only stops spells cast ON a unit (Linken's, Lotus): enemies count only when
+   *  the threat tool's `targeted_by` lists them (ADR-075). */
+  targeted_only?: boolean;
 }
 
 // ---------------------------------------------------------------------------

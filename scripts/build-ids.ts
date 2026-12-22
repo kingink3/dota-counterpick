@@ -93,5 +93,10 @@ for (const [id, key] of Object.entries(abilityIds)) {
   const ra = maxOf(rad?.value);
   ab[id] = { k: key, n: a.dname ?? key, cd: nums(a.cd), mc: nums(a.mc), f, ...(r ? { r } : {}), ...(ra ? { ra } : {}) };
 }
+// keep what the package dropped (abilities and items removed by a patch): stored matches still name them
+const before = JSON.parse(readFileSync(join(ROOT, "data", "ids.json"), "utf8")) as { items: Record<string, string>; names: Record<string, string>; abilities: typeof ab };
+for (const [id, k] of Object.entries(before.items)) items[id] ??= k;
+for (const [k, n] of Object.entries(before.names)) names[k] ??= n;
+for (const [id, a] of Object.entries(before.abilities)) ab[id] ??= a;
 writeFileSync(join(ROOT, "data", "ids.json"), JSON.stringify({ heroes, items, cd, mc, names, abilities: ab }));
 console.log(`ids.json: ${Object.keys(heroes).length} heroes, ${Object.keys(items).length} items, ${Object.keys(cd).length} cooldowns, ${Object.keys(ab).length} hero abilities`);

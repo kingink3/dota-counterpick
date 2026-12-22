@@ -170,7 +170,10 @@ test("match plan: damage split, threats with answers, a focus per phase", async 
   const pa = m.threats.find((t) => t.enemy === "phantom_assassin")!;
   assert.ok(pa.tools.length && pa.answer, "PA: a threat with an item answer");
   const axe = m.threats.find((t) => t.enemy === "axe")!;
-  assert.ok(axe.answer && axe.answer.rec.reasons.some((r) => r.enemy === "axe"), "Axe: the answer is about Axe");
+  // ADR-075: Berserker's Call is an area taunt - no spell block, and Anti-Mage does not build Aeon Disk
+  assert.ok(axe.tools.length, "Axe is named as a threat");
+  assert.ok(!axe.answer || axe.answer.rec.reasons.some((r) => r.enemy === "axe"), "Axe: an answer, if any, is about Axe");
+  assert.ok(!["linkens_sphere", "lotus_orb"].includes(axe.answer?.rec.code ?? ""), "Axe: not a spell block");
   for (const ph of ["lane", "mid", "late"] as const) assert.ok(m.focus[ph].title.length > 0);
   assert.deepEqual([phaseAt(-30), phaseAt(599), phaseAt(600), phaseAt(1499), phaseAt(1500)], ["lane", "lane", "mid", "mid", "late"]);
 });

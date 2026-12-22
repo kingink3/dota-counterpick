@@ -211,7 +211,7 @@ export const FOUNDATIONS: Module = {
         {
           h: "Tormentor, Roshan, day and night",
           p: [
-            "**Tormentor** first appears at **15:00** and returns 10 minutes after it is killed. Every kill gives gold and a **Greater Horn of Battle** (a wave of Mega creeps in each of your lanes); from its **second** kill it also drops an **Aghanim's Shard** for one of your two poorest heroes (by net worth) who does not have one yet.",
+            "**Tormentor** first appears at **15:00** and returns 10 minutes after it is killed. Every kill gives gold and a **Greater Horn of Battle** (a wave of Super creeps in each of your lanes, or Mega creeps if all enemy barracks are down); from its **second** kill it also drops an **Aghanim's Shard** for one of your two poorest heroes (by net worth) who does not have one yet.",
             "**Roshan** is the strongest neutral; killing him gives the **Aegis** (one extra life) and more. He respawns **8 to 11 minutes** after death, and since 7.42 every kill makes that timer **1 minute shorter** (never below 5 minutes): late Roshans come faster.",
             "**Day and night** switch every **5 minutes** (night first at 5:00). At night most heroes see less - good for ganks and moving unseen.",
           ],
@@ -238,7 +238,7 @@ export const FOUNDATIONS: Module = {
       situations: [
         { id: "ms1", scene: "It is 5:50. You are position 5 standing next to a large camp near your safe lane. The lane is calm.", q: "What is the best use of the next few seconds?", options: ["Hit the camp at about 5:53-5:55 and pull it away to stack it", "Wait until 6:00 and attack the camp", "Go to the enemy fountain", "Stand in the camp at 6:00"], correct: 0, why: "Pulling at :53-:55 empties the camp area at :00: a second camp spawns, doubling the farm for your carry later." },
         { id: "ms2", scene: "Minute 7. The shop shows 4 observer wards in stock and you have none.", q: "What does that mean?", options: ["The stock is capped: every 2:15 that passes wastes a ward - buy and place them", "Nothing: wards are useless before 10:00", "The enemy has no wards", "You should sell your boots"], correct: 0, why: "At 4 the stock stops growing; unused restocks are lost vision for the whole game." },
-        { id: "ms3", scene: "14:30. Your team is ahead and healthy; the enemy is farming far away.", q: "Which objective is about to appear?", options: ["Tormentor at 15:00 (gold and a Greater Horn of Battle)", "The first power rune", "A water rune", "The first Roshan respawn"], correct: 0, why: "Tormentor's first spawn is 15:00 (7.42); a healthy, ahead team can take it right away. The Horn pushes all three lanes with Mega creeps; the Shard comes from its second kill." },
+        { id: "ms3", scene: "14:30. Your team is ahead and healthy; the enemy is farming far away.", q: "Which objective is about to appear?", options: ["Tormentor at 15:00 (gold and a Greater Horn of Battle)", "The first power rune", "A water rune", "The first Roshan respawn"], correct: 0, why: "Tormentor's first spawn is 15:00 (7.42); a healthy, ahead team can take it right away. The Horn pushes all three lanes with Super creeps; the Shard comes from its second kill." },
       ],
       practice: [
         { id: "observers", text: "As position 4 or 5: place at least 8 observer wards.", roles: [4, 5], need: 2, of: 3 },

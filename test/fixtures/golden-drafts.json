@@ -68,10 +68,10 @@
           "silver_edge"
         ],
         "defense": [
-          "linkens_sphere",
-          "lotus_orb",
           "crimson_guard",
-          "shivas_guard"
+          "shivas_guard",
+          "aeon_disk",
+          "heavens_halberd"
         ],
         "damage": "physical"
       }
@@ -104,10 +104,10 @@
           "hurricane_pike"
         ],
         "defense": [
-          "linkens_sphere",
-          "lotus_orb",
           "ghost_scepter",
-          "aeon_disk"
+          "aeon_disk",
+          "crimson_guard",
+          "shivas_guard"
         ],
         "damage": "mixed"
       }

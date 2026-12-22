@@ -64,7 +64,7 @@ const ALIAS: Record<string, string[]> = {
   broodmother: ["Brood"], doom: ["Doom"], sniper: ["Kardel"], tinker: ["Boush"], gyrocopter: ["Gyro"], magnus: ["Mag"], mirana: ["Potm"],
   pangolier: ["Pango"], rubick: ["Rubick"], silencer: ["Silencer"], viper: ["Viper"], visage: ["Visage"], weaver: ["Weaver"], zeus: ["Zeus", "Zuus"],
   enchantress: ["Ench", "Enchantress"], bristleback: ["BB", "Bristle"], tidehunter: ["Tide"], kunkka: ["Kunkka", "Admiral"], marci: ["Marci"],
-  hoodwink: ["Hoodwink"], dawnbreaker: ["Dawnbreaker", "Valora"], muerta: ["Muerta"], ringmaster: ["Ringmaster"], kez: ["Kez"], largo: ["Largo"],
+  hoodwink: ["Hoodwink"], dawnbreaker: ["Dawnbreaker", "Valora"], muerta: ["Muerta"], ringmaster: ["Ringmaster"], kez: ["Kez"], largo: ["Largo"], bex: ["Bex", "Bogg"],
 };
 for (const [c, as] of Object.entries(ALIAS)) if (labelOf.has(c)) for (const a of as) if (a.length >= 2) add(a, c);
 // unique ability names -> owner

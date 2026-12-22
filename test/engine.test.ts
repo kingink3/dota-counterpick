@@ -562,6 +562,27 @@ test("a pick whose net score is not positive is not suggested", () => {
   }
 });
 
+test("ADR-075: a spell block answers targeted piercing disables only", () => {
+  const piercing = (enemy: string, item: string, enemyItems?: Record<string, string[]>) =>
+    engine
+      .recommend({ enemyHeroes: [enemy], ...(enemyItems ? { enemyItems } : {}) })
+      .defense.find((r) => r.code === item)
+      ?.reasons.some((r) => r.tool === "bkb_piercing_disable") ?? false;
+  for (const item of ["linkens_sphere", "lotus_orb"]) {
+    for (const h of ["doom", "beastmaster", "legion_commander", "batrider", "bane"]) assert.ok(piercing(h, item), `${item} vs ${h}`);
+    for (const h of ["axe", "faceless_void", "enigma", "magnus", "silencer", "treant"]) assert.ok(!piercing(h, item), `${item} vs ${h}`);
+  }
+  assert.ok(piercing("axe", "aeon_disk"), "Aeon Disk does not depend on targeting");
+  assert.ok(piercing("sven", "linkens_sphere", { sven: ["abyssal_blade"] }), "Abyssal Blade is a targeted stun");
+});
+
+test("Bex & Bogg: in the KB, nothing of hers pierces BKB, break and BKB answer her", () => {
+  const r = engine.recommend({ enemyHeroes: ["bex"] });
+  assert.deepEqual(r.uncovered, []);
+  assert.equal(r.defense[0]?.code, "black_king_bar");
+  assert.ok(r.items.some((i) => i.code === "silver_edge"), "Mouth of Madness is breakable");
+});
+
 test("defense except: Ghost Scepter is not offered vs Muerta (Pierce the Veil hits ethereal)", () => {
   const vsMuerta = engine.recommend({ enemyHeroes: ["muerta"] });
   assert.equal(rec(vsMuerta.defense, "ghost_scepter"), undefined);
