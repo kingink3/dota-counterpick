@@ -13,10 +13,10 @@
 //    lanes      lane outcome vs each enemy hero, per hero x position           ~65 calls
 //    neutrals   neutral items per hero x position                              ~43 calls
 //  A hero x position is kept with >= 10% of the hero's games and >= 3000 games (at
-//  least the hero's main position).
+//  least the hero's main position); pairs of the previous spec are kept.
 // =============================================================================
 
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const BRACKETS = "bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT]";
 const MIN_SHARE = 0.1;
@@ -53,6 +53,16 @@ for (const hero of heroes) {
   const sorted = [...m.entries()].sort((a, b) => b[1] - a[1]);
   const keep = sorted.filter(([, n]) => n / total >= MIN_SHARE && n >= MIN_GAMES);
   for (const [pos] of keep.length ? keep : sorted.slice(0, 1)) pairs.push([hero, pos]);
+}
+
+// a pair already collected stays: a thin window right after a patch must not drop a position
+const previous = "scripts/stratz/items.json";
+if (existsSync(previous)) {
+  const have = new Set(pairs.map(([h, p]) => `${h}:${p}`));
+  for (const [h, p] of (JSON.parse(readFileSync(previous, "utf8")) as { pairs: Array<[number, string]> }).pairs) {
+    if (!have.has(`${h}:${p}`)) pairs.push([h, p]);
+  }
+  pairs.sort((a, b) => a[0] - b[0]);
 }
 
 function chunked<T>(xs: T[], n: number, name: string, body: (chunk: T[]) => string): Batch[] {

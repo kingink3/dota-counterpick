@@ -43,11 +43,11 @@
   ],
   [
    7,
-   "POSITION_3"
+   "POSITION_2"
   ],
   [
    7,
-   "POSITION_2"
+   "POSITION_3"
   ],
   [
    7,
@@ -143,11 +143,11 @@
   ],
   [
    19,
-   "POSITION_4"
+   "POSITION_2"
   ],
   [
    19,
-   "POSITION_2"
+   "POSITION_4"
   ],
   [
    20,
@@ -171,11 +171,11 @@
   ],
   [
    21,
-   "POSITION_1"
+   "POSITION_5"
   ],
   [
    21,
-   "POSITION_5"
+   "POSITION_1"
   ],
   [
    22,
@@ -259,11 +259,11 @@
   ],
   [
    33,
-   "POSITION_3"
+   "POSITION_4"
   ],
   [
    33,
-   "POSITION_4"
+   "POSITION_3"
   ],
   [
    33,
@@ -279,11 +279,11 @@
   ],
   [
    35,
-   "POSITION_4"
+   "POSITION_1"
   ],
   [
    35,
-   "POSITION_1"
+   "POSITION_4"
   ],
   [
    36,
@@ -390,6 +390,10 @@
    "POSITION_2"
   ],
   [
+   49,
+   "POSITION_1"
+  ],
+  [
    50,
    "POSITION_5"
   ],
@@ -419,11 +423,11 @@
   ],
   [
    53,
-   "POSITION_1"
+   "POSITION_2"
   ],
   [
    53,
-   "POSITION_2"
+   "POSITION_1"
   ],
   [
    53,
@@ -448,6 +452,10 @@
   [
    57,
    "POSITION_3"
+  ],
+  [
+   57,
+   "POSITION_2"
   ],
   [
    57,
@@ -515,6 +523,14 @@
   ],
   [
    65,
+   "POSITION_2"
+  ],
+  [
+   65,
+   "POSITION_3"
+  ],
+  [
+   65,
    "POSITION_4"
   ],
   [
@@ -547,11 +563,11 @@
   ],
   [
    71,
-   "POSITION_3"
+   "POSITION_5"
   ],
   [
    71,
-   "POSITION_5"
+   "POSITION_3"
   ],
   [
    72,
@@ -559,11 +575,11 @@
   ],
   [
    72,
-   "POSITION_5"
+   "POSITION_1"
   ],
   [
    72,
-   "POSITION_1"
+   "POSITION_5"
   ],
   [
    73,
@@ -588,6 +604,10 @@
   [
    74,
    "POSITION_4"
+  ],
+  [
+   74,
+   "POSITION_5"
   ],
   [
    75,
@@ -623,11 +643,11 @@
   ],
   [
    80,
-   "POSITION_1"
+   "POSITION_2"
   ],
   [
    80,
-   "POSITION_2"
+   "POSITION_1"
   ],
   [
    81,
@@ -651,11 +671,11 @@
   ],
   [
    84,
-   "POSITION_5"
+   "POSITION_4"
   ],
   [
    84,
-   "POSITION_4"
+   "POSITION_5"
   ],
   [
    84,
@@ -671,11 +691,11 @@
   ],
   [
    85,
-   "POSITION_5"
+   "POSITION_3"
   ],
   [
    85,
-   "POSITION_3"
+   "POSITION_5"
   ],
   [
    86,
@@ -703,11 +723,11 @@
   ],
   [
    88,
-   "POSITION_2"
+   "POSITION_5"
   ],
   [
    88,
-   "POSITION_5"
+   "POSITION_2"
   ],
   [
    89,
@@ -819,11 +839,11 @@
   ],
   [
    102,
-   "POSITION_5"
+   "POSITION_3"
   ],
   [
    102,
-   "POSITION_3"
+   "POSITION_5"
   ],
   [
    102,
@@ -851,11 +871,11 @@
   ],
   [
    107,
-   "POSITION_2"
+   "POSITION_4"
   ],
   [
    107,
-   "POSITION_4"
+   "POSITION_2"
   ],
   [
    107,
@@ -879,15 +899,15 @@
   ],
   [
    110,
+   "POSITION_5"
+  ],
+  [
+   110,
    "POSITION_2"
   ],
   [
    110,
    "POSITION_3"
-  ],
-  [
-   110,
-   "POSITION_5"
   ],
   [
    111,
@@ -919,11 +939,11 @@
   ],
   [
    119,
-   "POSITION_4"
+   "POSITION_5"
   ],
   [
    119,
-   "POSITION_5"
+   "POSITION_4"
   ],
   [
    120,
@@ -1019,6 +1039,18 @@
   ],
   [
    145,
+   "POSITION_2"
+  ],
+  [
+   150,
+   "POSITION_4"
+  ],
+  [
+   150,
+   "POSITION_5"
+  ],
+  [
+   150,
    "POSITION_2"
   ],
   [
@@ -1161,7 +1193,7 @@
   },
   {
    "name": "matchups_031",
-   "query": "{ heroStats { m138: heroVsHeroMatchup(heroId: 138, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], take: 200) { advantage { heroId matchCountVs matchCountWith vs { heroId2 matchCount winCount synergy } with { heroId2 matchCount winCount synergy } } } m145: heroVsHeroMatchup(heroId: 145, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], take: 200) { advantage { heroId matchCountVs matchCountWith vs { heroId2 matchCount winCount synergy } with { heroId2 matchCount winCount synergy } } } m155: heroVsHeroMatchup(heroId: 155, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], take: 200) { advantage { heroId matchCountVs matchCountWith vs { heroId2 matchCount winCount synergy } with { heroId2 matchCount winCount synergy } } } } }"
+   "query": "{ heroStats { m138: heroVsHeroMatchup(heroId: 138, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], take: 200) { advantage { heroId matchCountVs matchCountWith vs { heroId2 matchCount winCount synergy } with { heroId2 matchCount winCount synergy } } } m145: heroVsHeroMatchup(heroId: 145, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], take: 200) { advantage { heroId matchCountVs matchCountWith vs { heroId2 matchCount winCount synergy } with { heroId2 matchCount winCount synergy } } } m150: heroVsHeroMatchup(heroId: 150, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], take: 200) { advantage { heroId matchCountVs matchCountWith vs { heroId2 matchCount winCount synergy } with { heroId2 matchCount winCount synergy } } } m155: heroVsHeroMatchup(heroId: 155, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], take: 200) { advantage { heroId matchCountVs matchCountWith vs { heroId2 matchCount winCount synergy } with { heroId2 matchCount winCount synergy } } } } }"
   }
  ]
 }

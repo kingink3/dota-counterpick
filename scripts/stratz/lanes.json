@@ -43,11 +43,11 @@
   ],
   [
    7,
-   "POSITION_3"
+   "POSITION_2"
   ],
   [
    7,
-   "POSITION_2"
+   "POSITION_3"
   ],
   [
    7,
@@ -143,11 +143,11 @@
   ],
   [
    19,
-   "POSITION_4"
+   "POSITION_2"
   ],
   [
    19,
-   "POSITION_2"
+   "POSITION_4"
   ],
   [
    20,
@@ -171,11 +171,11 @@
   ],
   [
    21,
-   "POSITION_1"
+   "POSITION_5"
   ],
   [
    21,
-   "POSITION_5"
+   "POSITION_1"
   ],
   [
    22,
@@ -259,11 +259,11 @@
   ],
   [
    33,
-   "POSITION_3"
+   "POSITION_4"
   ],
   [
    33,
-   "POSITION_4"
+   "POSITION_3"
   ],
   [
    33,
@@ -279,11 +279,11 @@
   ],
   [
    35,
-   "POSITION_4"
+   "POSITION_1"
   ],
   [
    35,
-   "POSITION_1"
+   "POSITION_4"
   ],
   [
    36,
@@ -390,6 +390,10 @@
    "POSITION_2"
   ],
   [
+   49,
+   "POSITION_1"
+  ],
+  [
    50,
    "POSITION_5"
   ],
@@ -419,11 +423,11 @@
   ],
   [
    53,
-   "POSITION_1"
+   "POSITION_2"
   ],
   [
    53,
-   "POSITION_2"
+   "POSITION_1"
   ],
   [
    53,
@@ -448,6 +452,10 @@
   [
    57,
    "POSITION_3"
+  ],
+  [
+   57,
+   "POSITION_2"
   ],
   [
    57,
@@ -515,6 +523,14 @@
   ],
   [
    65,
+   "POSITION_2"
+  ],
+  [
+   65,
+   "POSITION_3"
+  ],
+  [
+   65,
    "POSITION_4"
   ],
   [
@@ -547,11 +563,11 @@
   ],
   [
    71,
-   "POSITION_3"
+   "POSITION_5"
   ],
   [
    71,
-   "POSITION_5"
+   "POSITION_3"
   ],
   [
    72,
@@ -559,11 +575,11 @@
   ],
   [
    72,
-   "POSITION_5"
+   "POSITION_1"
   ],
   [
    72,
-   "POSITION_1"
+   "POSITION_5"
   ],
   [
    73,
@@ -588,6 +604,10 @@
   [
    74,
    "POSITION_4"
+  ],
+  [
+   74,
+   "POSITION_5"
   ],
   [
    75,
@@ -623,11 +643,11 @@
   ],
   [
    80,
-   "POSITION_1"
+   "POSITION_2"
   ],
   [
    80,
-   "POSITION_2"
+   "POSITION_1"
   ],
   [
    81,
@@ -651,11 +671,11 @@
   ],
   [
    84,
-   "POSITION_5"
+   "POSITION_4"
   ],
   [
    84,
-   "POSITION_4"
+   "POSITION_5"
   ],
   [
    84,
@@ -671,11 +691,11 @@
   ],
   [
    85,
-   "POSITION_5"
+   "POSITION_3"
   ],
   [
    85,
-   "POSITION_3"
+   "POSITION_5"
   ],
   [
    86,
@@ -703,11 +723,11 @@
   ],
   [
    88,
-   "POSITION_2"
+   "POSITION_5"
   ],
   [
    88,
-   "POSITION_5"
+   "POSITION_2"
   ],
   [
    89,
@@ -819,11 +839,11 @@
   ],
   [
    102,
-   "POSITION_5"
+   "POSITION_3"
   ],
   [
    102,
-   "POSITION_3"
+   "POSITION_5"
   ],
   [
    102,
@@ -851,11 +871,11 @@
   ],
   [
    107,
-   "POSITION_2"
+   "POSITION_4"
   ],
   [
    107,
-   "POSITION_4"
+   "POSITION_2"
   ],
   [
    107,
@@ -879,15 +899,15 @@
   ],
   [
    110,
+   "POSITION_5"
+  ],
+  [
+   110,
    "POSITION_2"
   ],
   [
    110,
    "POSITION_3"
-  ],
-  [
-   110,
-   "POSITION_5"
   ],
   [
    111,
@@ -919,11 +939,11 @@
   ],
   [
    119,
-   "POSITION_4"
+   "POSITION_5"
   ],
   [
    119,
-   "POSITION_5"
+   "POSITION_4"
   ],
   [
    120,
@@ -1022,6 +1042,18 @@
    "POSITION_2"
   ],
   [
+   150,
+   "POSITION_4"
+  ],
+  [
+   150,
+   "POSITION_5"
+  ],
+  [
+   150,
+   "POSITION_2"
+  ],
+  [
    155,
    "POSITION_3"
   ],
@@ -1045,7 +1077,7 @@
   },
   {
    "name": "lanes_002",
-   "query": "{ heroStats { h5_4: laneOutcome(heroId: 5, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h6_1: laneOutcome(heroId: 6, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h7_3: laneOutcome(heroId: 7, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h7_2: laneOutcome(heroId: 7, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h5_4: laneOutcome(heroId: 5, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h6_1: laneOutcome(heroId: 6, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h7_2: laneOutcome(heroId: 7, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h7_3: laneOutcome(heroId: 7, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_003",
@@ -1069,15 +1101,15 @@
   },
   {
    "name": "lanes_008",
-   "query": "{ heroStats { h18_1: laneOutcome(heroId: 18, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h19_3: laneOutcome(heroId: 19, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h19_1: laneOutcome(heroId: 19, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h19_4: laneOutcome(heroId: 19, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h18_1: laneOutcome(heroId: 18, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h19_3: laneOutcome(heroId: 19, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h19_1: laneOutcome(heroId: 19, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h19_2: laneOutcome(heroId: 19, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_009",
-   "query": "{ heroStats { h19_2: laneOutcome(heroId: 19, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h20_5: laneOutcome(heroId: 20, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h20_4: laneOutcome(heroId: 20, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h20_1: laneOutcome(heroId: 20, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h19_4: laneOutcome(heroId: 19, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h20_5: laneOutcome(heroId: 20, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h20_4: laneOutcome(heroId: 20, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h20_1: laneOutcome(heroId: 20, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_010",
-   "query": "{ heroStats { h21_4: laneOutcome(heroId: 21, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h21_2: laneOutcome(heroId: 21, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h21_1: laneOutcome(heroId: 21, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h21_5: laneOutcome(heroId: 21, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h21_4: laneOutcome(heroId: 21, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h21_2: laneOutcome(heroId: 21, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h21_5: laneOutcome(heroId: 21, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h21_1: laneOutcome(heroId: 21, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_011",
@@ -1101,11 +1133,11 @@
   },
   {
    "name": "lanes_016",
-   "query": "{ heroStats { h33_3: laneOutcome(heroId: 33, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h33_4: laneOutcome(heroId: 33, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h33_5: laneOutcome(heroId: 33, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h34_2: laneOutcome(heroId: 34, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h33_4: laneOutcome(heroId: 33, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h33_3: laneOutcome(heroId: 33, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h33_5: laneOutcome(heroId: 33, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h34_2: laneOutcome(heroId: 34, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_017",
-   "query": "{ heroStats { h35_2: laneOutcome(heroId: 35, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h35_4: laneOutcome(heroId: 35, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h35_1: laneOutcome(heroId: 35, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h36_2: laneOutcome(heroId: 36, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h35_2: laneOutcome(heroId: 35, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h35_1: laneOutcome(heroId: 35, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h35_4: laneOutcome(heroId: 35, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h36_2: laneOutcome(heroId: 36, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_018",
@@ -1133,166 +1165,174 @@
   },
   {
    "name": "lanes_024",
-   "query": "{ heroStats { h49_2: laneOutcome(heroId: 49, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h50_5: laneOutcome(heroId: 50, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h50_4: laneOutcome(heroId: 50, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h51_4: laneOutcome(heroId: 51, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h49_2: laneOutcome(heroId: 49, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h49_1: laneOutcome(heroId: 49, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h50_5: laneOutcome(heroId: 50, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h50_4: laneOutcome(heroId: 50, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_025",
-   "query": "{ heroStats { h51_5: laneOutcome(heroId: 51, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h51_3: laneOutcome(heroId: 51, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h52_2: laneOutcome(heroId: 52, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h53_4: laneOutcome(heroId: 53, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h51_4: laneOutcome(heroId: 51, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h51_5: laneOutcome(heroId: 51, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h51_3: laneOutcome(heroId: 51, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h52_2: laneOutcome(heroId: 52, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_026",
-   "query": "{ heroStats { h53_1: laneOutcome(heroId: 53, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h53_2: laneOutcome(heroId: 53, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h53_5: laneOutcome(heroId: 53, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h54_1: laneOutcome(heroId: 54, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h53_4: laneOutcome(heroId: 53, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h53_2: laneOutcome(heroId: 53, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h53_1: laneOutcome(heroId: 53, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h53_5: laneOutcome(heroId: 53, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_027",
-   "query": "{ heroStats { h55_3: laneOutcome(heroId: 55, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h56_1: laneOutcome(heroId: 56, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h56_2: laneOutcome(heroId: 56, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h57_3: laneOutcome(heroId: 57, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h54_1: laneOutcome(heroId: 54, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h55_3: laneOutcome(heroId: 55, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h56_1: laneOutcome(heroId: 56, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h56_2: laneOutcome(heroId: 56, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_028",
-   "query": "{ heroStats { h57_5: laneOutcome(heroId: 57, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h57_4: laneOutcome(heroId: 57, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h58_4: laneOutcome(heroId: 58, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h58_5: laneOutcome(heroId: 58, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h57_3: laneOutcome(heroId: 57, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h57_2: laneOutcome(heroId: 57, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h57_5: laneOutcome(heroId: 57, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h57_4: laneOutcome(heroId: 57, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_029",
-   "query": "{ heroStats { h59_2: laneOutcome(heroId: 59, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h59_3: laneOutcome(heroId: 59, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h60_3: laneOutcome(heroId: 60, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h61_2: laneOutcome(heroId: 61, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h58_4: laneOutcome(heroId: 58, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h58_5: laneOutcome(heroId: 58, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h59_2: laneOutcome(heroId: 59, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h59_3: laneOutcome(heroId: 59, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_030",
-   "query": "{ heroStats { h62_4: laneOutcome(heroId: 62, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h62_5: laneOutcome(heroId: 62, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h63_1: laneOutcome(heroId: 63, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h63_4: laneOutcome(heroId: 63, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h60_3: laneOutcome(heroId: 60, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h61_2: laneOutcome(heroId: 61, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h62_4: laneOutcome(heroId: 62, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h62_5: laneOutcome(heroId: 62, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_031",
-   "query": "{ heroStats { h63_2: laneOutcome(heroId: 63, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h63_5: laneOutcome(heroId: 63, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h64_5: laneOutcome(heroId: 64, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h64_4: laneOutcome(heroId: 64, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h63_1: laneOutcome(heroId: 63, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h63_4: laneOutcome(heroId: 63, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h63_2: laneOutcome(heroId: 63, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h63_5: laneOutcome(heroId: 63, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_032",
-   "query": "{ heroStats { h65_4: laneOutcome(heroId: 65, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h66_5: laneOutcome(heroId: 66, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h67_1: laneOutcome(heroId: 67, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h68_5: laneOutcome(heroId: 68, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h64_5: laneOutcome(heroId: 64, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h64_4: laneOutcome(heroId: 64, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h65_2: laneOutcome(heroId: 65, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h65_3: laneOutcome(heroId: 65, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_033",
-   "query": "{ heroStats { h68_4: laneOutcome(heroId: 68, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h69_3: laneOutcome(heroId: 69, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h70_1: laneOutcome(heroId: 70, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h71_4: laneOutcome(heroId: 71, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h65_4: laneOutcome(heroId: 65, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h66_5: laneOutcome(heroId: 66, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h67_1: laneOutcome(heroId: 67, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h68_5: laneOutcome(heroId: 68, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_034",
-   "query": "{ heroStats { h71_3: laneOutcome(heroId: 71, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h71_5: laneOutcome(heroId: 71, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h72_4: laneOutcome(heroId: 72, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h72_5: laneOutcome(heroId: 72, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h68_4: laneOutcome(heroId: 68, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h69_3: laneOutcome(heroId: 69, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h70_1: laneOutcome(heroId: 70, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h71_4: laneOutcome(heroId: 71, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_035",
-   "query": "{ heroStats { h72_1: laneOutcome(heroId: 72, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h73_1: laneOutcome(heroId: 73, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h73_3: laneOutcome(heroId: 73, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h73_2: laneOutcome(heroId: 73, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h71_5: laneOutcome(heroId: 71, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h71_3: laneOutcome(heroId: 71, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h72_4: laneOutcome(heroId: 72, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h72_1: laneOutcome(heroId: 72, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_036",
-   "query": "{ heroStats { h73_4: laneOutcome(heroId: 73, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h74_2: laneOutcome(heroId: 74, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h74_4: laneOutcome(heroId: 74, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h75_4: laneOutcome(heroId: 75, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h72_5: laneOutcome(heroId: 72, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h73_1: laneOutcome(heroId: 73, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h73_3: laneOutcome(heroId: 73, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h73_2: laneOutcome(heroId: 73, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_037",
-   "query": "{ heroStats { h75_5: laneOutcome(heroId: 75, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h75_2: laneOutcome(heroId: 75, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h76_2: laneOutcome(heroId: 76, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h77_3: laneOutcome(heroId: 77, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h73_4: laneOutcome(heroId: 73, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h74_2: laneOutcome(heroId: 74, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h74_4: laneOutcome(heroId: 74, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h74_5: laneOutcome(heroId: 74, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_038",
-   "query": "{ heroStats { h78_3: laneOutcome(heroId: 78, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h79_5: laneOutcome(heroId: 79, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h79_4: laneOutcome(heroId: 79, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h80_1: laneOutcome(heroId: 80, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h75_4: laneOutcome(heroId: 75, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h75_5: laneOutcome(heroId: 75, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h75_2: laneOutcome(heroId: 75, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h76_2: laneOutcome(heroId: 76, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_039",
-   "query": "{ heroStats { h80_2: laneOutcome(heroId: 80, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h81_3: laneOutcome(heroId: 81, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h81_1: laneOutcome(heroId: 81, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h82_2: laneOutcome(heroId: 82, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h77_3: laneOutcome(heroId: 77, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h78_3: laneOutcome(heroId: 78, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h79_5: laneOutcome(heroId: 79, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h79_4: laneOutcome(heroId: 79, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_040",
-   "query": "{ heroStats { h83_5: laneOutcome(heroId: 83, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h83_4: laneOutcome(heroId: 83, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h84_5: laneOutcome(heroId: 84, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h84_4: laneOutcome(heroId: 84, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h80_2: laneOutcome(heroId: 80, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h80_1: laneOutcome(heroId: 80, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h81_3: laneOutcome(heroId: 81, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h81_1: laneOutcome(heroId: 81, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_041",
-   "query": "{ heroStats { h84_3: laneOutcome(heroId: 84, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h84_2: laneOutcome(heroId: 84, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h85_4: laneOutcome(heroId: 85, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h85_5: laneOutcome(heroId: 85, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h82_2: laneOutcome(heroId: 82, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h83_5: laneOutcome(heroId: 83, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h83_4: laneOutcome(heroId: 83, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h84_4: laneOutcome(heroId: 84, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_042",
-   "query": "{ heroStats { h85_3: laneOutcome(heroId: 85, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h86_4: laneOutcome(heroId: 86, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h86_5: laneOutcome(heroId: 86, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h86_2: laneOutcome(heroId: 86, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h84_5: laneOutcome(heroId: 84, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h84_3: laneOutcome(heroId: 84, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h84_2: laneOutcome(heroId: 84, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h85_4: laneOutcome(heroId: 85, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_043",
-   "query": "{ heroStats { h87_5: laneOutcome(heroId: 87, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h87_4: laneOutcome(heroId: 87, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h88_4: laneOutcome(heroId: 88, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h88_2: laneOutcome(heroId: 88, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h85_3: laneOutcome(heroId: 85, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h85_5: laneOutcome(heroId: 85, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h86_4: laneOutcome(heroId: 86, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h86_5: laneOutcome(heroId: 86, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_044",
-   "query": "{ heroStats { h88_5: laneOutcome(heroId: 88, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h89_1: laneOutcome(heroId: 89, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h90_2: laneOutcome(heroId: 90, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h90_4: laneOutcome(heroId: 90, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h86_2: laneOutcome(heroId: 86, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h87_5: laneOutcome(heroId: 87, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h87_4: laneOutcome(heroId: 87, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h88_4: laneOutcome(heroId: 88, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_045",
-   "query": "{ heroStats { h90_5: laneOutcome(heroId: 90, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h91_5: laneOutcome(heroId: 91, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h91_2: laneOutcome(heroId: 91, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h91_4: laneOutcome(heroId: 91, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h88_5: laneOutcome(heroId: 88, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h88_2: laneOutcome(heroId: 88, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h89_1: laneOutcome(heroId: 89, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h90_2: laneOutcome(heroId: 90, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_046",
-   "query": "{ heroStats { h92_3: laneOutcome(heroId: 92, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h92_2: laneOutcome(heroId: 92, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h93_1: laneOutcome(heroId: 93, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h93_2: laneOutcome(heroId: 93, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h90_4: laneOutcome(heroId: 90, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h90_5: laneOutcome(heroId: 90, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h91_5: laneOutcome(heroId: 91, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h91_2: laneOutcome(heroId: 91, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_047",
-   "query": "{ heroStats { h94_1: laneOutcome(heroId: 94, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h94_2: laneOutcome(heroId: 94, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h95_1: laneOutcome(heroId: 95, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h96_3: laneOutcome(heroId: 96, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h91_4: laneOutcome(heroId: 91, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h92_3: laneOutcome(heroId: 92, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h92_2: laneOutcome(heroId: 92, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h93_1: laneOutcome(heroId: 93, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_048",
-   "query": "{ heroStats { h97_3: laneOutcome(heroId: 97, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h97_2: laneOutcome(heroId: 97, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h97_4: laneOutcome(heroId: 97, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h97_5: laneOutcome(heroId: 97, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h93_2: laneOutcome(heroId: 93, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h94_1: laneOutcome(heroId: 94, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h94_2: laneOutcome(heroId: 94, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h95_1: laneOutcome(heroId: 95, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_049",
-   "query": "{ heroStats { h98_3: laneOutcome(heroId: 98, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h99_3: laneOutcome(heroId: 99, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h100_4: laneOutcome(heroId: 100, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h100_5: laneOutcome(heroId: 100, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h96_3: laneOutcome(heroId: 96, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h97_3: laneOutcome(heroId: 97, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h97_2: laneOutcome(heroId: 97, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h97_4: laneOutcome(heroId: 97, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_050",
-   "query": "{ heroStats { h100_3: laneOutcome(heroId: 100, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h101_4: laneOutcome(heroId: 101, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h101_5: laneOutcome(heroId: 101, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h101_2: laneOutcome(heroId: 101, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h97_5: laneOutcome(heroId: 97, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h98_3: laneOutcome(heroId: 98, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h99_3: laneOutcome(heroId: 99, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h100_4: laneOutcome(heroId: 100, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_051",
-   "query": "{ heroStats { h102_5: laneOutcome(heroId: 102, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h102_3: laneOutcome(heroId: 102, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h102_4: laneOutcome(heroId: 102, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h103_3: laneOutcome(heroId: 103, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h100_5: laneOutcome(heroId: 100, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h100_3: laneOutcome(heroId: 100, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h101_4: laneOutcome(heroId: 101, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h101_5: laneOutcome(heroId: 101, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_052",
-   "query": "{ heroStats { h104_3: laneOutcome(heroId: 104, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h105_4: laneOutcome(heroId: 105, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h105_5: laneOutcome(heroId: 105, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h106_2: laneOutcome(heroId: 106, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h101_2: laneOutcome(heroId: 101, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h102_3: laneOutcome(heroId: 102, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h102_5: laneOutcome(heroId: 102, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h102_4: laneOutcome(heroId: 102, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_053",
-   "query": "{ heroStats { h107_2: laneOutcome(heroId: 107, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h107_4: laneOutcome(heroId: 107, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h107_3: laneOutcome(heroId: 107, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h107_5: laneOutcome(heroId: 107, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h103_3: laneOutcome(heroId: 103, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h104_3: laneOutcome(heroId: 104, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h105_4: laneOutcome(heroId: 105, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h105_5: laneOutcome(heroId: 105, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_054",
-   "query": "{ heroStats { h108_3: laneOutcome(heroId: 108, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h109_1: laneOutcome(heroId: 109, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h110_4: laneOutcome(heroId: 110, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h110_2: laneOutcome(heroId: 110, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h106_2: laneOutcome(heroId: 106, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h107_4: laneOutcome(heroId: 107, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h107_2: laneOutcome(heroId: 107, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h107_3: laneOutcome(heroId: 107, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_055",
-   "query": "{ heroStats { h110_3: laneOutcome(heroId: 110, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h110_5: laneOutcome(heroId: 110, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h111_5: laneOutcome(heroId: 111, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h111_4: laneOutcome(heroId: 111, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h107_5: laneOutcome(heroId: 107, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h108_3: laneOutcome(heroId: 108, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h109_1: laneOutcome(heroId: 109, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h110_4: laneOutcome(heroId: 110, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_056",
-   "query": "{ heroStats { h112_5: laneOutcome(heroId: 112, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h112_4: laneOutcome(heroId: 112, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h113_2: laneOutcome(heroId: 113, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h114_1: laneOutcome(heroId: 114, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h110_5: laneOutcome(heroId: 110, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h110_2: laneOutcome(heroId: 110, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h110_3: laneOutcome(heroId: 110, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h111_5: laneOutcome(heroId: 111, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_057",
-   "query": "{ heroStats { h114_2: laneOutcome(heroId: 114, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h119_4: laneOutcome(heroId: 119, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h119_5: laneOutcome(heroId: 119, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h120_2: laneOutcome(heroId: 120, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h111_4: laneOutcome(heroId: 111, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h112_5: laneOutcome(heroId: 112, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h112_4: laneOutcome(heroId: 112, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h113_2: laneOutcome(heroId: 113, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_058",
-   "query": "{ heroStats { h120_3: laneOutcome(heroId: 120, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h121_5: laneOutcome(heroId: 121, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h121_4: laneOutcome(heroId: 121, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h123_4: laneOutcome(heroId: 123, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h114_1: laneOutcome(heroId: 114, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h114_2: laneOutcome(heroId: 114, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h119_5: laneOutcome(heroId: 119, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h119_4: laneOutcome(heroId: 119, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_059",
-   "query": "{ heroStats { h123_5: laneOutcome(heroId: 123, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h126_2: laneOutcome(heroId: 126, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h128_4: laneOutcome(heroId: 128, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h128_5: laneOutcome(heroId: 128, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h120_2: laneOutcome(heroId: 120, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h120_3: laneOutcome(heroId: 120, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h121_5: laneOutcome(heroId: 121, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h121_4: laneOutcome(heroId: 121, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_060",
-   "query": "{ heroStats { h128_2: laneOutcome(heroId: 128, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h129_3: laneOutcome(heroId: 129, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h131_5: laneOutcome(heroId: 131, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h131_4: laneOutcome(heroId: 131, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h123_4: laneOutcome(heroId: 123, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h123_5: laneOutcome(heroId: 123, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h126_2: laneOutcome(heroId: 126, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h128_4: laneOutcome(heroId: 128, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_061",
-   "query": "{ heroStats { h135_3: laneOutcome(heroId: 135, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h136_2: laneOutcome(heroId: 136, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h136_4: laneOutcome(heroId: 136, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h136_3: laneOutcome(heroId: 136, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h128_5: laneOutcome(heroId: 128, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h128_2: laneOutcome(heroId: 128, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h129_3: laneOutcome(heroId: 129, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h131_5: laneOutcome(heroId: 131, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_062",
-   "query": "{ heroStats { h136_5: laneOutcome(heroId: 136, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h137_3: laneOutcome(heroId: 137, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h137_2: laneOutcome(heroId: 137, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h138_1: laneOutcome(heroId: 138, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h131_4: laneOutcome(heroId: 131, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h135_3: laneOutcome(heroId: 135, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h136_2: laneOutcome(heroId: 136, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h136_4: laneOutcome(heroId: 136, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_063",
-   "query": "{ heroStats { h138_2: laneOutcome(heroId: 138, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h145_1: laneOutcome(heroId: 145, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h145_2: laneOutcome(heroId: 145, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h155_3: laneOutcome(heroId: 155, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+   "query": "{ heroStats { h136_3: laneOutcome(heroId: 136, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h136_5: laneOutcome(heroId: 136, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h137_3: laneOutcome(heroId: 137, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h137_2: laneOutcome(heroId: 137, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   },
   {
    "name": "lanes_064",
+   "query": "{ heroStats { h138_1: laneOutcome(heroId: 138, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h138_2: laneOutcome(heroId: 138, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h145_1: laneOutcome(heroId: 145, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_1]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h145_2: laneOutcome(heroId: 145, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+  },
+  {
+   "name": "lanes_065",
+   "query": "{ heroStats { h150_4: laneOutcome(heroId: 150, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h150_5: laneOutcome(heroId: 150, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h150_2: laneOutcome(heroId: 150, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_2]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h155_3: laneOutcome(heroId: 155, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_3]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
+  },
+  {
+   "name": "lanes_066",
    "query": "{ heroStats { h155_5: laneOutcome(heroId: 155, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_5]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } h155_4: laneOutcome(heroId: 155, isWith: false, bracketBasicIds: [CRUSADER_ARCHON, LEGEND_ANCIENT], positionIds: [POSITION_4]) { heroId2 matchCount winCount drawCount lossCount stompWinCount stompLossCount } } }"
   }
  ]
