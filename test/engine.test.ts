@@ -607,8 +607,10 @@ test("team gaps: a lineup without disables rewards a candidate that brings them"
   for (const phys of ["slardar", "ursa", "lycan", "troll_warlord"]) {
     assert.ok(!rec(r.heroes, phys)?.reasons.some((x) => x.need === "damage_mix"), `${phys} deals physical - no damage-mix bonus`);
   }
-  const sd = rec(r.heroes, "shadow_demon");
-  assert.ok(sd?.reasons.some((x) => x.need === "damage_mix"), "all-physical team -> magic damage is a plus");
+  // which magic dealers make the list is up to the matchup data (ADR-061); those that do get the bonus
+  const magic = ["zeus", "crystal_maiden", "lion", "necrophos", "witch_doctor", "shadow_demon", "skywrath_mage"].map((h) => rec(r.heroes, h)).filter((x) => !!x);
+  assert.ok(magic.length > 0, "a magic dealer is on the list");
+  for (const m of magic) assert.ok(m.reasons.some((x) => x.need === "damage_mix"), `all-physical team -> ${m.code}'s magic damage is a plus`);
 });
 
 test("team gaps fade once the need is covered, and need known allies", () => {
@@ -638,8 +640,9 @@ test("enemy items: Butterfly raises true strike, BKB blunts silences, reasons na
   const mkb = rec(geared.items, "monkey_king_bar");
   assert.ok(mkb?.reasons.some((x) => x.tool === "true_strike" && x.via?.includes("Butterfly")), "MKB vs Butterfly, labelled");
   assert.equal(rec(plain.items, "monkey_king_bar"), undefined, "no MKB vs a Troll without evasion");
-  const silencer = rec(geared.heroes, "silencer");
-  assert.ok(!silencer || silencer.reasons.some((x) => x.resistance === "self_debuff_immunity" && x.via?.includes("Black King Bar")));
+  const blunted = (h: string) => rec(geared.heroes, h)?.reasons.some((x) => x.resistance === "self_debuff_immunity" && x.via?.includes("Black King Bar"));
+  assert.ok(blunted("drow_ranger"), "Gust does not go through BKB");
+  assert.ok(!blunted("silencer"), "Global Silence does");
 });
 
 test("enemy items: Linken's blunts targeted lockdown, Manta makes illusion clear count", () => {

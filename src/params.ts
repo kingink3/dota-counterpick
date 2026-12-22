@@ -243,10 +243,10 @@ export const PARAM_DOCS = {
     range: [1.2, 2.4],
   },
   STAT_PRIOR_GAMES: {
-    value: 1700,
+    value: 2250,
     kind: "derived",
     area: "stat",
-    why: "Games at which a measured matchup weighs as much as the mechanics: edge = (games x gap + 1700 x prior) / (games + 1700). It is the sampling variance of a win rate per game (2500 pp^2) divided by the variance of the true gap around the KB prior (1.22 pp squared, estimated on pairs with 5000+ games after removing sampling noise) - the standard shrinkage weight, not a tuned number. At 1700 games the two count equally; at 17 000 the data is 91% of the estimate. Replaces the +-6% cap of ADR-035 (ADR-061).",
+    why: "Games at which a measured matchup weighs as much as the mechanics: edge = (games x gap + 2250 x prior) / (games + 2250). It is the sampling variance of a win rate per game (2500 pp^2) divided by the variance of the true gap around the KB prior (1.05 pp squared, estimated on pairs with 5000+ games after removing sampling noise) - the standard shrinkage weight, not a tuned number. At 2250 games the two count equally; at 22 500 the data is 91% of the estimate. Was 1700 on the 7.41 and early 7.42 snapshots; the 2026-12-22 one gave 2258 (ADR-076). Replaces the +-6% cap of ADR-035 (ADR-061).",
     range: [850, 3400],
   },
   TEAM_KB_SCALE: {

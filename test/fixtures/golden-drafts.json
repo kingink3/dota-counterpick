@@ -19,9 +19,9 @@
       "expect": {
         "heroes": [
           "slark",
+          "templar_assassin",
           "viper",
-          "naga_siren",
-          "razor",
+          "alchemist",
           "anti_mage"
         ],
         "items": [
@@ -54,11 +54,11 @@
       },
       "expect": {
         "heroes": [
-          "sand_king",
-          "primal_beast",
           "earthshaker",
-          "dawnbreaker",
-          "lycan"
+          "primal_beast",
+          "necrophos",
+          "sand_king",
+          "centaur_warrunner"
         ],
         "items": [
           "abyssal_blade",
@@ -91,10 +91,10 @@
       "expect": {
         "heroes": [
           "necrophos",
+          "outworld_destroyer",
           "huskar",
-          "queen_of_pain",
-          "death_prophet",
-          "outworld_destroyer"
+          "tinker",
+          "shadow_fiend"
         ],
         "items": [
           "euls_scepter",
@@ -127,10 +127,10 @@
       "expect": {
         "heroes": [
           "pudge",
-          "rubick",
-          "shadow_demon",
-          "zeus",
-          "rattletrap"
+          "bex",
+          "mirana",
+          "rattletrap",
+          "ringmaster"
         ],
         "items": [
           "euls_scepter",
@@ -163,10 +163,10 @@
       "expect": {
         "heroes": [
           "sven",
-          "shadow_fiend",
           "phantom_assassin",
           "monkey_king",
-          "phantom_lancer"
+          "kez",
+          "shadow_fiend"
         ],
         "items": [
           "battlefury",
@@ -198,11 +198,11 @@
       },
       "expect": {
         "heroes": [
-          "lion",
           "nyx_assassin",
+          "earthshaker",
           "silencer",
-          "shadow_shaman",
-          "snapfire"
+          "weaver",
+          "bane"
         ],
         "items": [
           "scythe_of_vyse",
@@ -264,11 +264,11 @@
       },
       "expect": {
         "heroes": [
-          "tiny",
           "bristleback",
-          "lion",
           "beastmaster",
-          "meepo"
+          "dragon_knight",
+          "bounty_hunter",
+          "lycan"
         ],
         "items": [
           "gem_of_true_sight",
