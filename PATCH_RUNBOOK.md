@@ -125,6 +125,7 @@
    - `npm run build:baselines` → `data/baselines.json` (тест падает, если файл устарел);
    - `npm run kb:validate` → `KB_VALIDATION.md`: если `KB_PP_PER_POINT` или
      `STAT_PRIOR_GAMES` в отчёте ушли от значений в `src/params.ts` больше чем на ~15% —
+     (`STAT_PRIOR_GAMES` — только если бэктест подтвердит новое значение, ADR-078)
      обновить их;
    - таблица правил: правило с «п.п. за балл» далеко от общего наклона — кандидат на правку
      `pick_weight` в `taxonomy.yaml` (ADR-062; `weight` для предметов не трогать);

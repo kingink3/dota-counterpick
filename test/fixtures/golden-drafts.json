@@ -22,7 +22,7 @@
           "templar_assassin",
           "viper",
           "alchemist",
-          "anti_mage"
+          "tiny"
         ],
         "items": [
           "silver_edge",
@@ -58,7 +58,7 @@
           "primal_beast",
           "necrophos",
           "sand_king",
-          "centaur_warrunner"
+          "dark_seer"
         ],
         "items": [
           "abyssal_blade",
@@ -91,10 +91,10 @@
       "expect": {
         "heroes": [
           "necrophos",
-          "outworld_destroyer",
           "huskar",
+          "outworld_destroyer",
           "tinker",
-          "shadow_fiend"
+          "ember_spirit"
         ],
         "items": [
           "euls_scepter",
@@ -163,10 +163,10 @@
       "expect": {
         "heroes": [
           "sven",
+          "kez",
           "phantom_assassin",
           "monkey_king",
-          "kez",
-          "shadow_fiend"
+          "naga_siren"
         ],
         "items": [
           "battlefury",
@@ -202,7 +202,7 @@
           "earthshaker",
           "silencer",
           "weaver",
-          "bane"
+          "riki"
         ],
         "items": [
           "scythe_of_vyse",
@@ -268,7 +268,7 @@
           "beastmaster",
           "dragon_knight",
           "bounty_hunter",
-          "lycan"
+          "meepo"
         ],
         "items": [
           "gem_of_true_sight",
